@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-04T06:51:54.387Z",
+ "maj": "2026-12-04T17:05:47.341Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,123 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329068",
+   "titre": "American: Boston – Santiago, Chile. $545 (Basic Economy) / $705 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/04/american-boston-santiago-chile-545-basic-economy-705-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Santiago American’s $705 fare is a regular economy fare with ONE check luggage and normal size carry-on included Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-04T17:03:10.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329063",
+   "titre": "Copa: Washington D.C. – Buenos Aires, Argentina. $555 (Basic Economy / $779 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/04/copa-washington-d-c-buenos-aires-argentina-555-basic-economy-779-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Buenos Aires Matrix Airfare Search by ITA Software will price this at $605 (Basic Economy). Use those dates Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-04T16:53:43.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783838",
+   "titre": "Good deal 😎 ✌️ Cheap non-stop flights from Madrid to New York 🗽 for €361",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-new-york-e361/",
+   "texte": "Iberia is offering discounted non-stop flights from Madrid, Spain to New York, USA! Tickets available from €361 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-04T16:08:39.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783835",
+   "titre": "Well-rated 4🌟 hotel in lovely Krakow for €56/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krakow-e56-5/",
+   "texte": "Visit the beautiful city of Krakow! Book a double room at the highly rated 4* hotel for only €56/night.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-04T15:00:41.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783818",
+   "titre": "Prices down! 💥 High-season full-service flights from many European cities to Malaysia from €459",
+   "lien": "https://www.fly4free.com/flight-deals/europe/oman-air-flights-from-europe-to-malaysia-e459/",
+   "texte": "Whether you crave the bustling streets of Kuala Lumpur, the beaches of Langkawi, or the rainforests of Borneo – your Southeast Asian adventure begins now. Oman Air is offering discounted flights to Kuala Lumpur starting at €459 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-04T14:00:44.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783807",
+   "titre": "Full-service flights from London to Perth, Australia 🐨 for £577",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-perth-p577/",
+   "texte": "Adventure Awaits Down Under! Snag this excellent China Southern Airlines deal and fly to Perth starting at only £577 for a round trip. Unbeatable price, unforgettable journey - don't miss out!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-04T13:00:07.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783798",
+   "titre": "Well-rated 4🌟 Radisson Blu Ridzene Hotel in the heart of Riga, Latvia for €51/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-riga-e51/",
+   "texte": "Looking for an affordable European city break? The Radisson Blu Ridzene Hotel is an appealing choice for discovering Riga, a captivating Baltic capital known for its stunning architecture, rich history and vibrant cultural scene.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-04T12:00:19.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783765",
+   "titre": "HIGH SEASON ☀️ Cheap full-service flights from Dublin to Thailand & Vietnam from €490. Open-jaw from €538",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-dublin-to-thailand-vietnam-e490/",
+   "texte": "Discover two of Southeast Asia’s most fascinating destinations with full-service flights to Bangkok, Ho Chi Minh, or Hanoi from just €490 return. This incredible travel deal gives you the opportunity to experience vibrant cities, tropical beaches, rich cultural heritage, and world-famous cuisine, all while enjoying the comfort of a full-service airline.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-04T11:00:18.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783746",
+   "titre": "BEST SEASON ☀️ 🌴 Etihad Airways flights from many European cities to the Seychelles from €518",
+   "lien": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-seychelles-e518/",
+   "texte": "Dreaming of white-sand beaches, turquoise waters, and lush island escapes? Now’s the perfect time to turn that dream into reality with this amazing flight deal! Fly Etihad Airways to Mahe for just €518 round-trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-04T10:00:37.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783786",
+   "titre": "New AirAsia surcharge: Here’s how much you’ll pay from 2027",
+   "lien": "https://www.fly4free.com/news/new-airasia-surcharge-heres-how-much-youll-pay-from-2027/",
+   "texte": "Malaysian low-cost airline AirAsia will introduce a mandatory carbon surcharge on international flights from 15 January 2027. Economy class passengers will pay between 2 and 15 Malaysian ringgit (approximately €0.44–€3.32).",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-04T09:39:26.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783774",
+   "titre": "Winter escape to the UAE 🌴 Turkish Airlines flights from Czechia & Romania to Dubai from €301",
+   "lien": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-czechia-romania-to-dubai-e301/",
+   "texte": "Don't miss out on this fantastic opportunity to explore the United Arab Emirates! Turkish Airlines are offering discounted flights to vibrant Dubai starting at only €301 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-04T09:00:34.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783737",
+   "titre": "HIGH SEASON ☀️ Full-service flights from Amsterdam to Bangkok, Thailand for €519",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-bangkok-e519/",
+   "texte": "Escape to the tropical wonders of Thailand with these discounted Xiamen Airlines flights from €519 for a round trip!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-04T08:00:31.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783723",
+   "titre": "Turkish Airlines flights from Prague to South Korea & China 🍜 from €563. Open-jaw from €577",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-south-korea-china-e563/",
+   "texte": "Discounted Turkish Airlines flights to Seoul, Beijing, and Shanghai starting at only €563 round-trip! This deal gets you there in comfort-meals, checked baggage, and onboard service included.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-04T07:00:04.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=783715",
    "titre": "GREAT DEAL 💥 Cheap full-service flights from London to Macau for £329",
@@ -4410,123 +4527,6 @@
    "source": "Fly4free",
    "dollar": "USD",
    "date": "2026-11-18T10:00:55.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781170",
-   "titre": "Full-service flights from Bucharest to Taiwan for €544",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-taiwan-e550/",
-   "texte": "Explore the wonders of Taiwan with full-service Air China flights to Taipei for just €544 return! Discover the vibrant streets of Taipei, admire the island's spectacular mountain scenery, sample delicious Taiwanese street food and experience its fascinating blend of traditional culture and modern life. This affordable flight deal makes travelling from Romania to East Asia more accessible, offering an excellent opportunity to discover one of Asia's most exciting destinations.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-18T09:00:16.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781162",
-   "titre": "Prices down! 💥 Non-stop flights from several UK cities to exotic Barbados 🏝️ from £401",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-the-uk-to-barbados-p401/",
-   "texte": "This excellent TUI deal makes Caribbean sunshine more affordable than ever. You can now book direct flights to Bridgetown for just £401 return, even during peak travel months when prices are usually much higher.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-18T08:00:52.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781150",
-   "titre": "Last minute holiday in Dominican Republic for €835 p.p. ☀️ 🌊 LOT direct flights from Warsaw + 7-night B&B stay at well-rated aparthotel",
-   "lien": "https://www.fly4free.com/flight-deals/europe/holiday-in-dominican-republic-from-warsaw-e835/",
-   "texte": "Looking for an affordable Caribbean getaway? Discover the Dominican Republic with this attractive holiday package from €835 per person! Fly directly from Warsaw with LOT and enjoy 7 nights at a well-rated aparthotel with breakfast included. Spend your days exploring stunning beaches, swimming in crystal-clear waters or simply soaking up the tropical sunshine.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-18T07:00:24.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781060",
-   "titre": "GREAT DEAL 💥 Cheap full-service flights from London to Macau from €329",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-macau-p329/",
-   "texte": "From glittering skylines to rich cultural gems, your next unforgettable escape is just a booking away. Book now these discounted China Southern Airlines flights to Macau before this deal takes off!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-17T21:00:31.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781070",
-   "titre": "HIGH SEASON 😎 ☀️ Qatar Airways flights from European cities to Malaysia from €567",
-   "lien": "https://www.fly4free.com/flight-deals/europe/qatar-airways-flights-from-europe-to-malaysia-e567/",
-   "texte": "Whether you crave the bustling streets of Kuala Lumpur, the beaches of Langkawi, or the rainforests of Borneo – your Southeast Asian adventure begins now. Qatar Airways is offering discounted flights to Kuala Lumpur starting at €567 for a round trip.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-17T20:00:53.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328079",
-   "titre": "Singapore Air: San Francisco – Phuket, Thailand. $755. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/17/singapore-air-san-francisco-phuket-thailand-755-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Phuket Matrix Airfare Search by ITA Software will price this at $728. Use those dates on Singapore Air Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-17T19:53:03.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328075",
-   "titre": "Delta: Los Angeles – Cork, Ireland. $708 (Basic Economy) / $948 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/17/delta-los-angeles-cork-ireland-708-basic-economy-948-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Cork The $948 fare includes advance seat assignment, normal size carry-on and one checked bag. Delta / Air Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-17T19:28:21.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328073",
-   "titre": "Icelandair: Portland – Stockholm, Sweden. $434 (Basic Economy) / $554 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/17/icelandair-portland-stockholm-sweden-434-basic-economy-554-regular-economy-roundtrip-including-all-taxes-2/",
-   "texte": "A good sale to Stockholm The $554 fare includes ONE checked bag (if you don’t select the regular economy fare, checked luggage Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-17T19:23:30.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328070",
-   "titre": "American: Phoenix – Valencia, Spain. $730 (Basic Economy) / $970 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/17/american-phoenix-valencia-spain-730-basic-economy-970-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Valencia. Pricing will vary slightly depending on routing American / British Airways / Finnair / Iberia’s $970 fare Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-17T19:18:30.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=780986",
-   "titre": "Cheap full-service flights from Amsterdam to Melbourne & Sydney, Australia 🐨 from €652. Open-jaw for €670",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-australia-e652/",
-   "texte": "This amazing deal makes it more affordable than ever to explore the land Down Under! Xiamen Airlines are offering discounted flights starting at €652 for a round trip.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-17T19:00:16.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328066",
-   "titre": "Delta: New York – St. Thomas, US Virgin Islands. $281 (Basic Economy) / $401 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/17/delta-new-york-st-thomas-us-virgin-islands-281-basic-economy-401-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to/from St. Thomas The $401 fare is the regular fare includes advance seat assignment and a normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-17T18:53:17.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328063",
-   "titre": "Delta: San Francisco – Marrakech, Morocco. $761 (Basic Economy) / $1,001 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/17/delta-san-francisco-marrakech-morocco-761-basic-economy-1001-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Marrakech. Pricing will vary slightly depending on routing. The $1,001 fare includes advance seat assignment, normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-17T18:23:45.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328059",
-   "titre": "United: Philadelphia – Kona, Hawaii (and vice versa). $638 (Basic Economy) / $808 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/17/united-philadelphia-kona-hawaii-and-vice-versa-638-basic-economy-808-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to / from Kona The $808 is the Regular Economy fare with advance seat assignment and normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-17T18:13:36.000Z"
   }
  ]
 }
