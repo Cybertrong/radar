@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T01:03:15.955Z",
+ "maj": "2026-12-05T10:51:45.412Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,33 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783913",
+   "titre": "Full-service direct flights from Budapest to Ningbo, China 🍜 for €532",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-ningbo-e532/",
+   "texte": "Shanghai Airlines are offering affordable flights from Hungary's capital to China! Book tickets starting at only €532 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-05T10:00:22.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783926",
+   "titre": "HIGH SEASON ☀️ 🌴 Etihad Airways flights from several European cities to Sri Lanka from €547",
+   "lien": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-sri-lanka-e547/",
+   "texte": "Jet off to Colombo from just €547 for a round trip! Etihad Airways are offering affordable flights to Sri Lanka, an island of dazzling contrasts and epic adventures.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-05T09:00:19.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=783922",
+   "titre": "Full-service flights from Frankfurt to Idaho, USA 🏔️ for €456",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-boise-e456-2/",
+   "texte": "Dreaming of dramatic mountain scenery, pristine lakes, and unforgettable outdoor adventures? Idaho is an incredible destination for nature lovers looking to explore a different side of the United States. Condor & Alaska Airlines are offering discounted flights to Boise from €456 for a round trip!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-05T08:00:54.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=783899",
    "titre": "HIGH SEASON 🌴 Flights from Paris to the Dominican Republic for €563",
@@ -4500,33 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-11-18T19:53:15.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328141",
-   "titre": "Singapore Air: Los Angeles – Kuala Lumpur, Malaysia. $629. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/18/singapore-air-los-angeles-kuala-lumpur-malaysia-655-roundtrip-including-all-taxes-2/",
-   "texte": "A good sale to Kuala Lumpur Matrix Airfare Search by ITA Software will price this at $691. Use those dates on Singapore Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-18T19:33:33.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328137",
-   "titre": "Icelandair: Portland – Zurich, Switzerland. $556 (Basic Economy) / $696 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/18/icelandair-portland-zurich-switzerland-556-basic-economy-696-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Zurich The $696 fare includes ONE checked bag (if you don’t select the regular economy fare, checked luggage Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-18T19:28:28.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328133",
-   "titre": "Delta: Phoenix – Philadelphia (and vice versa). $256 (Basic Economy) / $386 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/18/delta-phoenix-philadelphia-and-vice-versa-256-basic-economy-386-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to / from Philadelphia The $386 fare is a regular economy fare with advance seat assignment and normal size Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-18T19:23:24.000Z"
   }
  ]
 }
