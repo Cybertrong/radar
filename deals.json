@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-05T20:39:17.665Z",
+ "maj": "2026-12-06T03:18:43.352Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,15 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784071",
+   "titre": "Qatar Airways flights from several German cities to Bali, Indonesia 🌸 from €669",
+   "lien": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-switzerland-to-bali-e669/",
+   "texte": "Discover the magic of Bali with Qatar Airways! Flights from Munich, Frankfurt, and Dusseldorf to this Indonesian island paradise start at just €669. From the iconic rice terraces of Tegallalang and the cultural charm of Ubud to the beautiful beaches of Uluwatu and Seminyak, there's something for every traveller.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-05T21:00:50.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=784055",
    "titre": "Holiday in Krabi, Thailand for €797 p.p. 🌴 🥥 Flights from Vienna + 10-night stay at top-rated 4* hotel",
@@ -4518,15 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-11-19T19:18:35.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328193",
-   "titre": "Asiana: New York – Guangzhou, China. $870. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/19/asiana-new-york-guangzhou-china-870-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Guangzhou Matrix by Airfare Search will price this at $928. Use those dates on Expedia should reprice to Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-19T19:08:46.000Z"
   }
  ]
 }
