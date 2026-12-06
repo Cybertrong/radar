@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-06T03:18:43.352Z",
+ "maj": "2026-12-06T13:38:51.932Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,60 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784165",
+   "titre": "CHEAP 💥 Non-stop flights from Barcelona to New York for €349",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-barcelona-to-new-york-e349-2/",
+   "texte": "Level by Iberia is offering discounted non-stop flights from to New York (JFK)! Tickets available from only €349 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-06T13:00:11.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784171",
+   "titre": "HIGH SEASON 🌴 🥥 4* The Phu Beach Hotel in Krabi, Thailand for €57/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e57-3/",
+   "texte": "Hotel bargain for your tropical escape! Book a bed and breakfast stay at the 4* resort starting at only €57 per night.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-06T12:00:09.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784157",
+   "titre": "Cheap full-service flights from Germany to Taiwan 🍜 from €468",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-taiwan-e468/",
+   "texte": "Looking for an affordable way to travel to Asia? These discounted Air China flights to Taipei could be the perfect opportunity! For only €468 return, you can plan an unforgettable getaway to an island packed with cultural treasures, spectacular scenery, and incredible food.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-06T11:00:52.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784136",
+   "titre": "LOT flights from Prague to Vietnam & Thailand 😍 from €523",
+   "lien": "https://www.fly4free.com/flight-deals/europe/lot-flights-from-prague-to-vietnam-thailand-e523/",
+   "texte": "Explore the wonders of Southeast Asia with these affordable LOT flights to Bangkok and Hanoi starting at just €523 return! Whether you want to discover the bustling streets of Bangkok, cruise through Ha Long Bay or explore the lantern-lit streets of Hoi An, these two countries promise an unforgettable adventure.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-06T10:00:51.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784127",
+   "titre": "Australia is calling 🦘 Full-service flights from Frankfurt to Sydney for €665",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-sydney-e665/",
+   "texte": "China Southern Airlines has launched great-value fares to Sydney from just €665 return, making a long-haul trip to Australia more accessible than ever!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-06T09:00:42.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784111",
+   "titre": "Fares down! 💥 Cheap flights from many European cities to Cape Town, South Africa 🦒 from €380",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e380/",
+   "texte": "Escape to one of the world’s most spectacular destinations with discounted Condor flights to Cape Town from just €380 return. Framed by the iconic Table Mountain and surrounded by the Atlantic Ocean, Cape Town is a city where breathtaking landscapes, vibrant culture, and unforgettable wildlife experiences come together.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-06T08:00:00.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=784071",
    "titre": "Qatar Airways flights from several German cities to Bali, Indonesia 🌸 from €669",
@@ -4473,60 +4527,6 @@
    "source": "Fly4free",
    "dollar": "USD",
    "date": "2026-11-20T07:00:34.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781384",
-   "titre": "Pure heaven 🌴️️️️️️Top-rated 4* hotel on Koh Samui, Thailand for €75/double with breakfast in high season",
-   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-resort-on-koh-samui-e75/",
-   "texte": "If you want Koh Samui without staying right in the middle of its busiest resort areas, this is a particularly beautiful option. Set on a lush coastal hillside between Chaweng and Lamai, the resort combines tropical gardens, sweeping Gulf of Thailand views and a small private beach tucked into the rocks below.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-19T21:00:35.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781359",
-   "titre": "☀️ Winter sun in Lanzarote! Direct flights from Bratislava + 7 nights at a 4-star hotel for €474 p.p.",
-   "lien": "https://www.fly4free.com/flight-deals/europe/holiday-in-lanzarote-from-bratislava-2/",
-   "texte": "Swap cold European winter for volcanic landscapes, ocean views and plenty of Canary Islands sunshine. This deal combines direct Ryanair flights from Bratislava with a week at a well-rated 4-star THB hotel for €474 per person, based on two people sharing.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-19T20:00:27.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328208",
-   "titre": "Korean Air: San Francisco – Seoul, South Korea. $629. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/19/korean-air-san-francisco-seoul-south-korea-629-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Seoul Matrix Airfare Search by ITA Software will price this at $656. Use those dates on Expedia should Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-19T19:53:04.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328203",
-   "titre": "Alaska Air / Qantas: Los Angeles – Sydney, Australia. $716. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/19/alaska-air-qantas-los-angeles-sydney-australia-716-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Sydney This fare include ONE checked bag. You will need to get an Electronic Travel Authorization for entry Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-19T19:48:58.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328199",
-   "titre": "Delta: Portland – Catania, Sicily, Italy. $716 (Basic Economy) / $956 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/19/delta-portland-catania-sicily-italy-716-basic-economy-956-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Catania. Pricing will vary slightly depending on routing The $956 fare includes advance seat assignment, normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-19T19:23:23.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328196",
-   "titre": "Alaska Air: Phoenix – Kauai, Hawaii (and vice versa). $367 (Basic Economy) / $477 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/19/alaska-air-phoenix-kauai-hawaii-and-vice-versa-367-basic-economy-477-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to/from Kauai The $477 fare is a regular economy fare with advance seat assignment and a normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-19T19:18:35.000Z"
   }
  ]
 }
