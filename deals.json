@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-07T03:34:20.102Z",
+ "maj": "2026-12-07T15:37:04.884Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,87 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784370",
+   "titre": "🚆 Super practical 4-star stay in Vienna: Premier Inn hotel for €61/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e61-6/",
+   "texte": "Fancy visiting the capital of Austria? Take advantage of this great hotel deal and book a stay at the highly rated 4* Premier Inn Wien City Hauptbahnhof for only €61/night (based on 2 people sharing).",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-07T15:00:38.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784388",
+   "titre": "2-in-1 flights from many European cities to scenic Nepal 🏔️ & Kuwait from €387",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-kuwait-nepal-e387/",
+   "texte": "Explore two fascinating destinations on one unforgettable trip! This combination of Pegasus and Jazeera Airways flights starting at €387 return (including all flights) will make you discover Nepal's breathtaking Himalayan landscapes, ancient temples and vibrant culture and experience Kuwait's modern skyline, traditional souks and Arabian hospitality.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-07T14:00:42.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784380",
+   "titre": "SUMMER ☀️ Flights from Budapest to New York 🗽 for €455",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-new-york-e455/",
+   "texte": "The Big Apple awaits! Now you can book discounted Condor flights to New York starting at €455 for a round trip, making your dream American adventure more affordable than ever.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-07T13:00:36.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784368",
+   "titre": "Well-rated 4* hotel in exotic Gili Islands, Indonesia 🥥 for €38/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-gili-trawangan-e38-2/",
+   "texte": "Exotic break in the Indonesian island of Gili Trawangan! Book a double room at the 4* Marc Hotel Gili Trawangan for only €38/night.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-07T12:00:36.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784355",
+   "titre": "HIGH SEASON 🌴🥥 Full-service flights from Brussels to the Philippines for €544",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-the-philippines-e544/",
+   "texte": "This is a fantastic opportunity to explore one of Southeast Asia's most breathtaking destinations without breaking the bank! Book Juneyao Airlines tickets starting at €544 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-07T11:00:26.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784346",
+   "titre": "Good deal 😎 ✌️ Full-service flights from London to Zimbabwe for £568",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-zimbabwe-p568/",
+   "texte": "Uganda Airlines are offering affordable flights from the UK to Harare with rates starting at £568 for a round trip!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-07T10:00:46.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784330",
+   "titre": "Cheap holiday in Phuket, Thailand for €623 p.p. 😎 🍹Flights from Prague + 10-night stay at well-rated 4* hotel",
+   "lien": "https://www.fly4free.com/flight-deals/europe/holiday-in-phuket-from-prague-e623/",
+   "texte": "Jump at the chance to book a budget-friendly holiday in Thailand! The price includes discounted Air Arabia flights and accommodation at the highly rated 4* hotel for €623 per person (based on 2 people sharing).",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-07T09:00:46.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784326",
+   "titre": "Last-minute deal to Cape Verde 🏝️ Cheap full-service direct charter flights from Warsaw to Sal for €298",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-cape-verde-e298/",
+   "texte": "New last minute date is available now! Discover a tropical paradise in the Atlantic Ocean, where golden beaches, turquoise waters and spectacular volcanic landscapes await. Enter Air is offering discounted direct flights to the sun-soaked island of Sal starting at €298 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-07T08:00:46.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784315",
+   "titre": "Cheap full-service flights from Brussels & Helsinki to Hong Kong from €438",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-helsinki-to-hong-kong-e438/",
+   "texte": "Dreaming of an exciting escape to Asia? Juneyao Airlines offering discounted flights to Hong Kong currently available from just €438 return, making it a great opportunity to explore one of the world’s most fascinating cities without spending a fortune on airfare.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-07T07:00:21.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=784309",
    "titre": "Cheap full-service flights from London to Sri Lanka 🌴 from £477",
@@ -4446,87 +4527,6 @@
    "source": "Fly4free",
    "dollar": "USD",
    "date": "2026-11-21T10:00:19.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781277",
-   "titre": "HIGH SEASON ☀️ Non-stop British Airways A380 flights from London to Singapore for £575",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-singapore-p575/",
-   "texte": "British Airways are offering discounted fares for non-stop flights from London, UK to Singapore! Tickets are available from for £575 for a round trip.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-21T09:00:55.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781543",
-   "titre": "Vietnam last minute 😎 ✌️ Cheap full-service flights from Amsterdam to Hanoi or Ho Chi Minh from €488",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-vietnam-e488/",
-   "texte": "Ready for your Vietnam adventure? China Eastern Airlines are offering discounted full-service flights to Ho Chi Minh and Hanoi starting at just €488 for a round trip!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-21T08:00:39.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781495",
-   "titre": "Bargain fares! 😎 Cheap full-service flights from Paris to Bali, Indonesia 🌴 for €486",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e486/",
-   "texte": "Dreaming of the ultimate tropical getaway? Xiamen Airlines are offering discounted flights to Denpasar, with roundtrip fares starting from just €486 - a superb value for travel to Indonesia’s premier island escape!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-20T21:00:31.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781531",
-   "titre": "PRICE DROP 💥 Cheap non-stop flights from Frankfurt to tropical Mauritius 🏝️ 🥥 for €469",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-mauritius-e469-2/",
-   "texte": "Ready for an unforgettable tropical adventure? Secure your ticket to paradise with these Condor non-stop flights to Mauritius starting at just €469 for a round trip! Discover an island where spectacular scenery and endless summer days meet a fascinating cultural blend.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-20T20:00:15.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328272",
-   "titre": "Korean Air: San Francisco – Cebu, Philippines. $769. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/20/korean-air-san-francisco-cebu-philippines-769-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Cebu Matrix Airfare Search by ITA Software will price this at $801. Use those dates on Expedia should Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-20T19:53:39.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328267",
-   "titre": "Korean Air: Los Angeles – Chiang Mai, Thailand. $749. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/20/korean-air-los-angeles-chiang-mai-thailand-749-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Chiang Mai. Matrix Airfare Search by ITA Software will price this at $780. Use those dates on Expedia Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-20T19:28:43.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328263",
-   "titre": "Delta: Portland – Kristiansand, Norway. $589 (Basic Economy) / $839 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/20/delta-portland-kristiansand-norway-589-basic-economy-839-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Kristiansand. Pricing will vary slightly depending on routing. The $839 fare includes advance seat assignment, a normal size Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-20T19:23:25.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328256",
-   "titre": "American / STARLUX: Phoenix – Taipei, Taiwan. $754. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/20/american-starlux-phoenix-taipei-taiwan-754-roundtrip-including-all-taxes/",
-   "texte": "A good sale for nonstop service to Taipei Matrix Airfare Search by ITA Software will price this at $798. Use those dates Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-20T19:18:47.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781501",
-   "titre": "Cheap direct flights from London to Cape Town, South Africa 🐧 for £373",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-cape-town-p373/",
-   "texte": "Ready for a trip that combines epic nature, wildlife, and vibrant cities? You can fly direct to Cape Town with Norse Atlantic Airways from just £373 return — an incredible price for one of the most diverse destinations in the world.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-20T19:00:37.000Z"
   }
  ]
 }
