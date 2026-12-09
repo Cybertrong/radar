@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T04:51:57.466Z",
+ "maj": "2026-12-09T21:16:27.849Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,285 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784627",
+   "titre": "Cheap non-stop flights from London to Calgary – gateway to amazing Banff National Park in Canada 🍁 for £390",
+   "lien": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-calgary-p390/",
+   "texte": "Admire the scenic landscapes of Western Canada! Air Canada is offering cheap airfares to Calgary starting at only £390 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T21:00:37.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784743",
+   "titre": "PEAK SEASON 🌴 Turkish Airlines flights from major German cities to Malaysia from €559",
+   "lien": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-germany-to-malaysia-e559/",
+   "texte": "Whether you crave the bustling streets of Kuala Lumpur, the beaches of Langkawi, or the rainforests of Borneo – your Southeast Asian adventure begins now. Turkish Airlines are offering discounted flights to Kuala Lumpur starting at €559 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T20:00:48.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329450",
+   "titre": "Delta / Air France: San Francisco – Papeete, Tahiti, French Polynesia. $611 (Basic Economy) / $821 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/delta-air-france-san-francisco-papeete-tahiti-french-polynesia-611-basic-economy-821-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "Pricey island to get to. If you want to go to Bora Bora, you need to buy another ticket with Air Tahiti. Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T19:53:52.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329446",
+   "titre": "Korean Air: Los Angeles – Manila, Philippines. $736. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/korean-air-los-angeles-manila-philippines-736-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Manila Matrix Airfare Search by ITA Software will price this at $770. Use those dates on Expedia should Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T19:28:48.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329441",
+   "titre": "Delta / KLM Royal Dutch: Portland – New Delhi, India. $841 (Basic Economy) / $991 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/delta-klm-royal-dutch-portland-new-delhi-india-841-basic-economy-991-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to New Delhi The $991 fare includes advance seat assignment, normal size carry-on and one checked bag. Delta / Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T19:23:51.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329437",
+   "titre": "Alaska Air: Phoenix – Maui, Hawaii (and vice versa). $397 (Basic Economy) / $507 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/alaska-air-phoenix-maui-hawaii-and-vice-versa-397-basic-economy-507-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Maui The $507 fare is a regular economy fare with advance seat assignment and a normal size carry-on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T19:18:24.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784739",
+   "titre": "Cheap full-service direct flights from London to Chongqing, China for £457",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-chongqing-p457/",
+   "texte": "Explore ancient culture, fiery cuisine, and breathtaking mountain views in one of China’s most vibrant cities! Tianjin Airlines are offering cheap flights to Chongqing starting at only £457 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T19:00:49.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329433",
+   "titre": "American: New York – Saint Vincent and the Grenadines. $347 (Basic Economy) / $447 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/american-new-york-saint-vincent-and-the-grenadines-347-basic-economy-447-regular-economy-roundtrip-including-all-taxes-2/",
+   "texte": "A good sale to Saint Vincent and the Grenadines. Pricing will vary slightly depending on routing. The $447 fare is the regular Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T18:53:00.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329428",
+   "titre": "Singapore Air: San Francisco – Kuala Lumpur, Malaysia. $697. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/singapore-air-san-francisco-kuala-lumpur-malaysia-697-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Kuala Lumpur Matrix Airfare Search by ITA Software will price this at $769. Use those dates on Singapore Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T18:23:46.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329422",
+   "titre": "Qatar Airways: Philadelphia – New Delhi, India. $915. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/qatar-airways-philadelphia-new-delhi-india-915-roundtrip-including-all-taxes-2/",
+   "texte": "A good sale to New Delhi Sample Travel Date: April 15th – 23rd, 2027 This is just ONE SAMPLE travel date, for Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T18:13:09.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329419",
+   "titre": "Cathay Pacific: Seattle – Hangzhou, China. $782. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/cathay-pacific-seattle-hangzhou-china-782-roundtrip-including-all-taxes-2/",
+   "texte": "A good sale to Hangzhou Matrix Airfare Search by ITA Software will price this at $807. Use those dates on Expedia should Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T18:03:26.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784682",
+   "titre": "California is calling! 🏄 Non-stop flights from Frankfurt to San Francisco for €513",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-and-frankfurt-to-san-francisco-e513/",
+   "texte": "West Coast adventures start here! Grab discounted Condor direct flights to San Francisco for only €513 return and experience one of America's most exciting cities. Wander through colourful neighbourhoods, admire the Golden Gate Bridge, explore Fisherman's Wharf and enjoy the city's legendary food scene. Fancy exploring beyond the city? California's stunning coastline, charming coastal towns and spectacular national parks are waiting to be discovered!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T18:02:15.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329414",
+   "titre": "Korean Air: Los Angeles – Ho Chi Minh City, Vietnam. $741. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/korean-air-los-angeles-ho-chi-minh-city-vietnam-741-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Ho Chi Minh City. Matrix Airfare Search by ITA Software will price this at $766. Use those dates Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T17:53:05.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329410",
+   "titre": "Korean Air: Dallas – Chiang Mai, Thailand. $888. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/korean-air-dallas-chiang-mai-thailand-888-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Chiang Mai. Matrix Airfare Search by ITA Software will price this at $919. Use those dates on Expedia Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T17:43:38.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329406",
+   "titre": "Korean Air: Chicago – Ho Chi Minh City, Vietnam. $840. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/korean-air-chicago-ho-chi-minh-city-vietnam-840-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Ho Chi Minh City Matrix Airfare Search by ITA Software will price this at $869. Use those dates Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T17:33:45.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329400",
+   "titre": "Alaska Air: Miami – Seattle (and vice versa). $297 (Basic Economy) / $427 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/alaska-air-miami-seattle-and-vice-versa-297-basic-economy-427-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Seattle The $427 fare is a regular economy fare with advance seat assignment and a normal size carry-on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T17:23:10.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329396",
+   "titre": "Delta: New York – New Delhi, India. $789 (Basic Economy) / $939 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/delta-new-york-new-delhi-india-789-basic-economy-939-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to New Delhi. Pricing will vary slightly depending on routing. The $939 fare includes advance seat assignment, normal size Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T17:13:36.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784722",
+   "titre": "Modern and stylish 4🌟 The Social Hub Berlin Alexanderplatz for €55/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-berlin-e55-2/",
+   "texte": "Looking for an affordable city break in Berlin without compromising on comfort? The well-rated 4-star The Social Hub Berlin Alexanderplatz is an excellent option, with this deal offering stays from just €55 per night for a double room.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T17:04:55.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329392",
+   "titre": "Delta: Boston – Nairobi, Kenya. $957. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/delta-boston-nairobi-kenya-957-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Nairobi. Pricing will vary slightly depending on routing. Sample Travel Date: February 9th – 16th, 2027 This is Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T17:03:59.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329388",
+   "titre": "Copa Air: Washington D.C. – Cartagena, Colombia. $336 (Basic Economy / $484 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/09/copa-air-washington-d-c-cartagena-colombia-336-basic-economy-484-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Cartagena Matrix Airfare Search by ITA Software will price this at $400 (Basic Economy). Use those dates on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-09T16:53:17.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784634",
+   "titre": "Good price for a direct flight! 😎 ✌️ Copenhagen to Seoul, South Korea for €582",
+   "lien": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-copenhagen-to-south-korea-e582-2/",
+   "texte": "Fly non-stop from Copenhagen to South Korea starting from €582 for a round trip! Discover the perfect mix of ancient traditions and ultra-modern experiences in Seoul, a city that never sleeps. Whether you’re exploring historic sites, indulging in Korean BBQ, or shopping for the latest fashion, South Korea offers an unforgettable adventure.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T16:06:19.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784718",
+   "titre": "B&B stay at sea view 4* Baía Madeira Hotel 🌊 for €65/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-madeira-e75/",
+   "texte": "Looking for an affordable Madeira getaway with a beautiful ocean view? This B&B deal at the 4-star Baía Madeira Hotel starts from just €65 per double, making it an appealing option for a relaxing island escape without stretching your budget.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T15:08:30.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784762",
+   "titre": "INCREDIBLE DEAL! 😲 🔥 Cheap open-jaw flights from many European cities to the Caribbean and South America 🌎 from €440",
+   "lien": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-europe-the-caribbean-to-south-america-e440/",
+   "texte": "This is a very interesting fare if you’re flexible with your departure and return cities! Visit multiple destinations on one trip, discover vibrant cities, relax on tropical beaches and experience different cultures without having to fly back from your arrival airport. With fares this good, it's the perfect opportunity to plan an unforgettable multi-destination adventure; it’s still booked as one ticket, just with different cities at each end.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T14:10:38.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784689",
+   "titre": "Well-rated and seafront 4* hotel in Athens from €56/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-athens-e56-3/",
+   "texte": "Enjoy a seaside escape in Athens without stretching your budget! This well-rated 4-star hotel boasts a fantastic seafront location, making it a great choice for travellers who want to combine Greek city breaks with relaxing coastal views. Whether you're planning a sunny getaway or a few days exploring the Greek capital, this accommodation offers excellent value, with double rooms starting at just €56.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T13:00:44.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784608",
+   "titre": "Wizz Air expands its Budapest network with seven routes to Mediterranean resorts",
+   "lien": "https://www.fly4free.com/flight-deals/europe/wizz-air-expands-its-budapest-network-with-seven-routes-to-mediterranean-resorts/",
+   "texte": "Hungarian low-cost carrier Wizz Air is expanding its flight programme from Budapest for the summer 2027 season. The airline will launch six new routes, resume flights to Salerno and increase frequencies to eight popular tourist destinations.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T12:36:41.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784730",
+   "titre": "CHEAP 💥 Flights from Prague to New York 🗽 for €304",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-new-york-e304/",
+   "texte": "The Big Apple awaits! Now you can book discounted Condor flights to New York for just €304 for a round trip, making your dream American adventure more affordable than ever.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T12:00:47.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784702",
+   "titre": "HIGH SEASON 🌴 🥥 2-in-1 flights from Budapest & Nice to Egypt & Maldives from €456",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-nice-to-egypt-maldives-e456/",
+   "texte": "Escape the European winter with a fantastic 2-in-1 adventure booking this combination of flights to Cairo and onwards to Male for just €456. Explore Egypt's fascinating history, golden beaches and Red Sea resorts before heading to the Maldives for turquoise lagoons, white-sand beaches and tropical island vibes. With high-season travel dates, this is a fantastic opportunity to enjoy two dream holidays for one amazing price!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T11:00:23.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784692",
+   "titre": "SUMMER ☀️ Austrian Airlines direct flights from Vienna to Chicago & Los Angeles from €537. Open-jaw for €571",
+   "lien": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-vienna-to-chicago-los-angeles-e537/",
+   "texte": "Looking for a great flight deal to the USA? Now’s your chance to book non-stop flights to Chicago and Los Angeles from just €537 round-trip!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T10:00:02.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784661",
+   "titre": "Adventure time in Africa 🤠 🇳🇦 Flights from many European cities to Namibia from €552",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-namibia-e552/",
+   "texte": "Pack your bags and prepare for the journey of a lifetime! Condor & FlySafair are offering affordable fares to Windhoek starting at €552 round trip. Explore the vast deserts, stunning wildlife, and unforgettable landscapes!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T09:00:01.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784638",
+   "titre": "Cheap non-stop flights from Dusseldorf to Curaçao🦩 for €417",
+   "lien": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e417/",
+   "texte": "Trade grey skies for turquoise bays, warm Caribbean evenings and colorful waterfront streets. With discounted TUI and Corendon flights to Curaçao from €417 return, this is an easy way to turn winter into a proper tropical break.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T08:00:40.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784649",
+   "titre": "Last-minute holiday in Cape Verde for €801 p.p. 🌴 🥥 Cheap direct flights from Warsaw + 7-night All-Inclusive stay at 4* Melià resort",
+   "lien": "https://www.fly4free.com/flight-deals/europe/holiday-in-cape-verde-from-warsaw-e801/",
+   "texte": "Exotic escape to the island of Sal! Book a stay at the highly rated hotel and non-stop Enter Air flights from Warsaw for just €801 per person (based on 2 people sharing).",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-09T07:00:14.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=784083",
    "titre": "Why travel could become more expensive in 2027: 10 compelling reasons",
@@ -4248,285 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-11-23T18:53:35.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328429",
-   "titre": "Scandinavian Airlines: San Francisco – Copenhagen, Denmark. $598 (Basic Economy) / $698 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/scandinavian-airlines-san-francisco-copenhagen-denmark-598-basic-economy-698-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale for nonstop service to Copenhagen Matrix Airfare Search by ITA Software will price this at $612 (Basic Economy). Use Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T18:23:12.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328426",
-   "titre": "Qatar Airways: Philadelphia – Chennai, India. $842. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/qatar-airways-philadelphia-chennai-india-842-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Chennai Sample Travel Date: February 3rd – 10th, 2027 This is just ONE SAMPLE travel date, for more Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T18:13:39.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328421",
-   "titre": "Scandinavian Airlines: Seattle – Copenhagen, Denmark. $448 (Basic Economy) / $548 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/select-scandinavian-airlines-chicago-copenhagen-denmark-448-basic-economy-548-regular-economy-roundtrip-including-all-taxes-scandinavian-airlines-seattle-copenhagen/",
-   "texte": "A good sale to Denmark Matrix Airfare Search by ITA Software will price this at $462 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T18:03:16.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781893",
-   "titre": "SUMMER ☀️ Austrian Airlines direct flights from Vienna to Los Angeles for €564",
-   "lien": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-vienna-to-los-angeles-e564/",
-   "texte": "Soak up the sun, stroll Hollywood Boulevard, or explore Yosemite — your West Coast adventure awaits! Austrian Airlines are offering affordable airfares to Los Angeles starting at €564 for a round trip.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T18:00:10.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328417",
-   "titre": "Scandinavian Airlines: Los Angeles – Copenhagen, Denmark. $548 (Basic Economy) / $648 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/scandinavian-airlines-los-angeles-copenhagen-denmark-548-basic-economy-648-regular-economy-roundtrip-including-all-taxes-2/",
-   "texte": "A good sale for nonstop service to Copenhagen Matrix Airfare Search by ITA Software will price this at $562 (Basic Economy). Use Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T17:53:20.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328414",
-   "titre": "United: Dallas – Cartagena, Colombia. $358 (Basic Economy) / $518 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/united-dallas-cartagena-colombia-358-basic-economy-518-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Cartagena United’s $518 fare is a regular economy fare with ONE checked bag and a normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T17:43:53.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328410",
-   "titre": "Scandinavian Airlines: Chicago – Copenhagen, Denmark. $448 (Basic Economy) / $548 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/scandinavian-airlines-chicago-copenhagen-denmark-448-basic-economy-548-regular-economy-roundtrip-including-all-taxes-2/",
-   "texte": "A good sale to Copenhagen Matrix Airfare Search by ITA Software will price this at $462 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T17:33:58.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328407",
-   "titre": "Scandinavian Airlines: Miami – Copenhagen, Denmark. $548 (Basic Economy) / $648 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/scandinavian-airlines-miami-copenhagen-denmark-548-basic-economy-648-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale for nonstop service to Copenhagen Matrix Airfare Search by ITA Software will price this at $562 (Basic Economy). Use Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T17:23:24.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328401",
-   "titre": "Scandinavian Airlines: Newark – Stockholm, Sweden. $459 (Basic Economy) / $559 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/scandinavian-airlines-newark-stockholm-sweden-459-basic-economy-559-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Stockholm Matrix Airfare Search by ITA Software will price this at $473 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T17:13:17.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328397",
-   "titre": "Scandinavian Airlines: Boston – Copenhagen, Denmark. $448 (Basic Economy) / $528 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/scandinavian-airlines-boston-copenhagen-denmark-448-basic-economy-528-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Copenhagen Matrix Airfare Search by ITA Software will price this at $462 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T17:03:36.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781766",
-   "titre": "B&B stay at top-rated 4* Senetan Villas & Spa Resort in Bali 🌴 for €28/double",
-   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-resort-in-bali-e28-2/",
-   "texte": "Looking for an affordable stay in Bali without compromising on comfort? Senetan Villas & Spa Resort is a highly rated 4-star property offering a relaxing base in one of the island’s most popular destinations, with prices from just €28 per night for a double room.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T17:00:15.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328393",
-   "titre": "Scandinavian Airlines: Washington D.C. – Copenhagen, Denmark. $448 (Basic Economy) / $528 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/scandinavian-airlines-washington-d-c-copenhagen-denmark-448-basic-economy-528-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale for nonstop service to Copenhagen Matrix Airfare Search by ITA Software will price this at $462 (Basic Economy). Use Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T16:53:09.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781886",
-   "titre": "Winter break in Dubai for €380 p.p. 😏 Cheap flights from Bucharest + 5-night stay at well-rated 4* hotel",
-   "lien": "https://www.fly4free.com/flight-deals/europe/holiday-in-dubai-from-bucharest-e380/",
-   "texte": "Enjoy an unforgettable Dubai escape from just €380 per person (based on two people sharing). This incredible package includes discounted Pegasus flights and a 5-night stay at the well-rated 4* hotel offering outstanding value for one of the world’s most glamorous destinations.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T16:00:52.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=782017",
-   "titre": "⚡Ryanair’s new seat rule: free seats now revealed just hours before your flight",
-   "lien": "https://www.fly4free.com/flight-deals/europe/ryanair-changes-free-seat-allocation-rules/",
-   "texte": "Ryanair has changed its seat allocation rules for passengers who do not want to pay to choose a seat. They will now find out their seat number approximately 3–4 hours before departure, rather than during online check-in as before. The change took effect in late October 2026, but the airline did not make a separate announcement.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T15:24:26.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781909",
-   "titre": "B&B stay at top-rated 4* hotel in picturesque Český Krumlov, Czechia 💕 for €65/double",
-   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-cesky-krumlov-e65/",
-   "texte": "Discover the fairytale charm of Český Krumlov, one of the Czech Republic’s most lovely destinations! Stay at the highly rated 4-star hotel with breakfast included from just €65 per double room. Wake up to a delicious breakfast before exploring the town’s enchanting medieval streets, colourful historic houses and magnificent castle overlooking the Vltava River.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T15:00:47.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781899",
-   "titre": "BRAZILIAN SUMMER 😎 🍹 Non-stop flights from Madrid to Sao Paulo for €587",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-madrid-to-sao-paulo-e587/",
-   "texte": "Experience comfort, reliability, and direct service to one of Brazil’s most exciting destinations! LATAM is offering discounted flights to Sao Paulo starting at only €587 for a round trip.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T13:55:02.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781915",
-   "titre": "Excellent hotel bargain 😉 B&B stay at well-rated 4✨ hotel on Lake Maggiore, Italy for €49/double",
-   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lake-maggiore-e49/",
-   "texte": "An amazing Lake Maggiore getaway for less! Enjoy a B&B stay at a well-rated 4-star hotel in one of Italy's most beautiful lake destinations for just €49 per night for two people. Wake up to the charm of northern Italy, explore picturesque lakeside towns, admire stunning Alpine scenery and enjoy a relaxing break without stretching your budget. This fantastic hotel deal is perfect for an affordable Italian escape!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T12:50:02.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781946",
-   "titre": "Fantastic Sale 😎 ✌️ Cheap flights from Italy & Spain to major US cities from €293",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-spain-to-usa-e303/",
-   "texte": "Aer Lingus is offering discounted airfares to Chicago, Los Angeles, Boston, Washington D.C. and New York starting at €293 for a round trip!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T11:45:55.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781925",
-   "titre": "Winter in paradise 😎 🏝️ Full-service flights from several European cities to the Maldives from €562",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-maldives-e562/",
-   "texte": "Experience pure paradise with these full-service Gulf Air flights to Male starting at just €562 for a round trip! Switch city life for sugar-soft sands, crystal-clear seas, and tropical serenity-where you can unwind, adventure, and indulge in a truly unforgettable escape.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T11:00:13.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781772",
-   "titre": "Bargain fares 😎 Cheap full-service flights from Manchester to Hong Kong & Guangzhou, China from £393",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-guangzhou-p393/",
-   "texte": "Take advantage of these discounted Juneyao Airlines fares to discover Hong Kong's spectacular harbour, famous food markets and dazzling cityscape, or head to Guangzhou for authentic Cantonese cuisine, fascinating temples and a taste of southern China. Great prices for a long-haul adventure, with full-service airlines included!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T10:00:15.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781860",
-   "titre": "PEAK SEASON 🌴 🥥 2-in-1 flights from Prague, Vienna or Berlin to Abu Dhabi & Sri Lanka from €463",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-or-berlin-to-abu-dhabi-and-sri-lanka-e463/",
-   "texte": "This itinerary combines a warm Middle Eastern stopover with a tropical escape to Sri Lanka — and the best part is that all flights are direct, operated by Pegasus and Etihad Airways.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T09:00:18.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781872",
-   "titre": "BEST SEASON ☀️ Cheap full-service flights from London to exotic Malaysian Borneo 🦧 for £486",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysian-borneo-p486/",
-   "texte": "Head off on a trip to exotic Borneo! China Southern Airlines are offering discounted flights to Kota Kinabalu, Malaysia starting at only £486 for a round trip.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T08:00:44.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781853",
-   "titre": "FARE DROP 💥 Cheap non-stop flights from Stockholm to Bangkok, Thailand for €375",
-   "lien": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-stockholm-to-bangkok/",
-   "texte": "Dreaming of turquoise waters, white sand beaches, and tropical adventures? Now’s the perfect time to plan your escape! Discover the beauty of Thailand with discounted Norse flights starting at just €375 round-trip.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T07:00:48.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781658",
-   "titre": "SUMMER ☀️ Non-stop flights from Berlin to New York 🗽 for €441",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-berlin-to-new-york-e441/",
-   "texte": "Skip the layovers and fly straight to the city that never sleeps with United — skyline views, Broadway nights, and Central Park strolls await. Book now these discounted United flights to Newark Airport (EWR) before this deal takes off!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-22T21:00:08.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781727",
-   "titre": "High Season 3-in-1 trip across Thailand 🌴 🥥 Flights from Vienna, Budapest & Prague to Bangkok, Chiang Mai and Phuket from €627",
-   "lien": "https://www.fly4free.com/flight-deals/europe/trip-from-vienna-prague-to-thailand-e627/",
-   "texte": "Three destinations, one incredible Thailand adventure! Fly from Vienna, Budapest or Prague and discover Bangkok, Chiang Mai and Phuket with this fantastic multi-city deal from €627. Enjoy the capital’s lively atmosphere, explore the cultural treasures and mountain scenery of northern Thailand, then finish your holiday relaxing on Phuket’s stunning beaches. Travelling during the high season makes this an especially appealing opportunity to experience Thailand at its best!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-22T20:00:23.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328389",
-   "titre": "American: San Francisco – Tampa, Florida (and vice versa). $200 (Basic Economy) / $330 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/22/american-san-francisco-tampa-florida-and-vice-versa-200-basic-economy-330-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to / from Tampa. Pricing can vary slightly depending on routing The $330 fare is the regular fare which Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-22T19:53:02.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328382",
-   "titre": "Korean Air: Los Angeles – Macao. $713. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/22/korean-air-los-angeles-macao-713-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Macao Matrix Airfare Search by ITA Software will price this at $742. Use those dates on Expedia should Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-22T19:28:32.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328379",
-   "titre": "Delta: Portland – Aalborg, Denmark. $588 (Basic Economy) / $828 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/22/delta-portland-aalborg-denmark-588-basic-economy-828-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Aalborg. Pricing will vary slightly depending on routing. The $828 fare includes advance seat assignment, normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-22T19:23:12.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328375",
-   "titre": "jetBlue: Phoenix – Paris, France. $727 (Basic Economy) / $927 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/22/jetblue-phoenix-paris-france-727-basic-economy-927-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Paris The $927 fare includes advance seat assignment, normal size carry-on and one checked bag. jetBlue also has Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-22T19:18:53.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781776",
-   "titre": "Cheap full-service flights from Amsterdam to Cambodia for €514",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-cambodia-e514/",
-   "texte": "Take advantage of an exceptional long-haul deal and fly in comfort to the enchanting landscapes of Cambodia starting at only €514 return with Xiamen Air.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-22T19:00:38.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328371",
-   "titre": "American: Newark – Las Vegas (and vice versa). $200 (Basic Economy) / $330 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/22/american-newark-las-vegas-and-vice-versa-200-basic-economy-330-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to / from Las Vegas. Pricing can vary slightly depending on routing The $330 fare is the regular fare Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-22T18:53:14.000Z"
   }
  ]
 }
