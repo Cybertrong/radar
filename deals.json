@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-09T21:16:27.849Z",
+ "maj": "2026-12-10T10:29:35.916Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,42 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784853",
+   "titre": "Explore Australia! 🐨 🦘 Cheap full-service flights from London to Melbourne & Sydney from £521",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-australia-p521/",
+   "texte": "Score an incredible long-haul flight deal with cheap Xiamen Airlines flights to Sydney or Melbourne starting at just £521 return. If Australia has been on your bucket list, this is the kind of fare worth jumping on, especially considering the huge distance between the UK and Australia.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-10T10:00:41.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784610",
+   "titre": "Holiday in Langkawi, Malaysia for €696 p.p. 🌴 🥥 Flights from Vienna + 9-night stay at highly rated 4* hotel",
+   "lien": "https://www.fly4free.com/flight-deals/europe/holiday-in-langkawi-from-vienna-e696/",
+   "texte": "Jump at the chance to book a budget-friendly holiday in Malaysia! The price includes discounted Scoot flights and accommodation at the well-rated 4* hotel for €696 per person (based on 2 people sharing).",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-10T09:00:09.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784832",
+   "titre": "Full-service flights from Frankfurt to Port Elizabeth, South Africa for €521",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-port-elizabeth-e521/",
+   "texte": "Condor and FlySafair are offering discounted flights to Port Elizabeth at a very good price! Located along the beautiful Eastern Cape, Port Elizabeth is the perfect starting point for an unforgettable African adventure. Book tickets for €521 return.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-10T08:00:07.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=784823",
+   "titre": "XMAS & NYE🎄🎉 Air France/KLM flights from Bucharest to New York 🗽 for €491",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-new-york-e491/",
+   "texte": "Now’s your chance to experience the energy of NYC without breaking the bank! Take advantage of these discounted Air France/KLM flights to New York (JFK) starting at only €491 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-10T07:00:08.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=784627",
    "titre": "Cheap non-stop flights from London to Calgary – gateway to amazing Banff National Park in Canada 🍁 for £390",
@@ -4491,42 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-11-23T19:28:14.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328441",
-   "titre": "Delta: Portland – Stavanger, Norway. $589 (Basic Economy) / $829 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/delta-portland-stavanger-norway-589-basic-economy-829-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Stavanger. Pricing will vary slightly depending on routing. The $829 fare includes advance seat assignment, a normal size Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T19:23:08.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328436",
-   "titre": "The Shorthaul – Delta: Phoenix – Salt Lake City, Utah (and vice versa). $157 (Basic Economy) / $267 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/the-shorthaul-delta-phoenix-salt-lake-city-utah-and-vice-versa-157-basic-economy-267-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale for nonstop service to/from Salt Lake City The $267 fare is a regular economy fare with advance seat assignment Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T19:18:18.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=781980",
-   "titre": "Cheap full-service flights from many European cities to South Africa 🤠 from €478",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-south-africa-e478/",
-   "texte": "Craving wild landscapes, vibrant culture, and unforgettable safaris? Snag discounted Ethiopian Airlines flights to Cape Town starting at just €478 for a round trip. Pack your bags — South Africa is calling!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-23T19:00:00.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328433",
-   "titre": "Scandinavian Airlines: New York – Amsterdam, Netherlands. $466 (Basic Economy) / $566 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/23/scandinavian-airlines-new-york-amsterdam-netherlands-466-basic-economy-566-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Amsterdam. Pricing will vary slightly depending on routing. Matrix Airfare Search by ITA Software will price this at Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-23T18:53:35.000Z"
   }
  ]
 }
