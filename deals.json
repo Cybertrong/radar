@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-13T23:53:13.960Z",
+ "maj": "2026-12-14T14:25:13.431Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,78 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785639",
+   "titre": "PEAK SEASON 🌴 🥥 Full-service flights from Frankfurt to the Philippines for €493",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-the-philippines-e493/",
+   "texte": "A tropical holiday in the Philippines doesn’t have to cost a fortune! Air China & Juneyao Airlines are offering discounted return flights to Manila starting at €493, offering an excellent opportunity to visit one of Asia’s most beautiful destinations for less.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-14T14:00:58.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785602",
+   "titre": "Good deal! 😉 Cheap non-stop flights from Milan to Cape Verde 🏝️ for €145",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-milan-to-cape-verde-e145/",
+   "texte": "If you are dreaming of warm weather, golden beaches, and crystal-clear Atlantic waters, this is the perfect opportunity for an affordable tropical getaway. Cape Verde is famous for its year-round sunshine, relaxed atmosphere, colourful culture, and volcanic landscapes. Direct Easyjet flights make the journey easy and comfortable, allowing you to reach paradise without stressful stopovers.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-14T13:00:09.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785608",
+   "titre": "Break in Austria 💕 🇦🇹 Modern 4* Veluna One Hotel Salzburg from €62/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-salzburg-e62/",
+   "texte": "Fancy a little Austrian getaway? This well-rated 4-star Veluna One Hotel Salzburg makes a lovely base for exploring the beautiful city of Salzburg, with double rooms from just €62! Wander through the UNESCO-listed historic centre, visit Mozart's birthplace, admire the stunning architecture and soak up the city's unique Alpine charm. A fantastic-value opportunity for couples looking to enjoy a memorable European city break!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-14T11:55:47.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785573",
+   "titre": "Collection of cheap full-service flights from many European cities to Taiwan 🍜 from €419",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-taiwan-e419/",
+   "texte": "If you have been dreaming of exploring Taipei’s vibrant night markets, tasting authentic Taiwanese street food, or discovering the island’s spectacular landscapes, these China Eastern and Air China fares are a great opportunity to book a long-haul adventure at an attractive fare.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-14T10:50:41.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785566",
+   "titre": "Excellent last-minute fares 💥 Full-service direct charter flights from several Polish cities to Zanzibar 🏝️ from €477",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-zanzibar-e477-2/",
+   "texte": "Check out these affordable Enter Air direct flights to the island of Zanzibar, Tanzania. Book tickets starting at €477 for a round trip!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-14T09:45:41.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785544",
+   "titre": "PEAK SEASON 🌴 🥥 2-in-1 flights from many European cities to Oman & Sri Lanka from €532",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-oman-sri-lanka-e548/",
+   "texte": "Two countries, one amazing adventure! Take advantage of this combination of low cost flights to Muscat and onwards to Colombo for only €532. Experience Oman's unique blend of traditional Arabian culture, dramatic deserts and coastal scenery, then continue to Sri Lanka for golden beaches, wildlife encounters and lush green landscapes. An excellent opportunity to explore two diverse destinations without spending a fortune on flights!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-14T09:00:38.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785525",
+   "titre": "THAILAND’S PEAK SEASON 🌴 Cheap full-service flights from Brussels to Phuket & Bangkok from €508. Open-jaw for €526",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-thailand-e508/",
+   "texte": "Escape to the tropical wonders of Thailand with these discounted Juneyao Airlines flights from Belgium from €508 for a round trip!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-14T08:00:13.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785511",
+   "titre": "Full-service flights from many European cities to the Philippines 🏝️ from £417/€510",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-p417/",
+   "texte": "Fancy an adventure in Southeast Asia? Fly to Manila with these China Southern Airlines flights starting at only £417/€510 return. Explore one of the world's most beautiful tropical destinations, home to more than 7,000 islands, pristine beaches and incredible underwater scenery. Whether you're after island-hopping adventures, world-class snorkelling or relaxing days by the sea, this deal is a great excuse to visit the Philippines!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-14T07:00:11.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=785465",
    "titre": "Full-service flights from London to Bali, Indonesia 🌴 🥥 for £503",
@@ -4455,78 +4527,6 @@
    "source": "Fly4free",
    "dollar": "USD",
    "date": "2026-11-27T20:55:08.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328675",
-   "titre": "United: San Francisco – Geneva, Switzerland. $546 (Basic Economy) / $786 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/27/united-san-francisco-geneva-switzerland-546-basic-economy-786-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Geneva United and its partners Air Canada, Austrian, Lufthansa and Swiss Air’s $786 fare is a regular economy Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-27T19:33:49.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328672",
-   "titre": "Iberia: Los Angeles – Madrid, Spain. $562 (Basic Economy) / $802 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/27/iberia-los-angeles-madrid-spain-562-basic-economy-802-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale for nonstop service to Madrid. Matrix Airfare Search by ITA Software will price this at $590 (Regular Economy). Use Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-27T19:28:48.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328668",
-   "titre": "Delta: Portland – Lisbon, Portugal. $580 (Basic Economy) / $820 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/27/delta-portland-lisbon-portugal-580-basic-economy-820-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Lisbon. Pricing will vary slightly depending on routing. The $820 fare includes advance seat assignment, a normal size Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-27T19:23:28.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328664",
-   "titre": "American: Phoenix – Barcelona, Spain. $565 (Basic Economy) / $805 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/27/american-phoenix-barcelona-spain-565-basic-economy-805-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Barcelona. Pricing will vary slightly depending on routing American / British Airways / Finnair / Iberia’s $805 fare Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-27T19:18:39.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=782730",
-   "titre": "SPRING 2027 ✈️ 🌎🏝️ Canada + the Bahamas + Florida in one trip from Dublin for €668",
-   "lien": "https://www.fly4free.com/flight-deals/europe/bahamas-toronto-florida-trip/",
-   "texte": "This itinerary combines three completely different holidays in one 18-night trip: start with big-city sightseeing in Toronto, slow everything down with more than a week in the Bahamas, then finish with five nights of theme parks and entertainment in Orlando.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-27T19:15:39.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328660",
-   "titre": "Delta: New York – Dublin, Ireland. $465 (Basic Economy) / $705 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/27/delta-new-york-dublin-ireland-465-basic-economy-705-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Dublin The $705 fare includes advance seat assignment, normal size carry-on and one checked bag. Delta / Air Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-27T18:53:10.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=782703",
-   "titre": "Eurowings launches four new routes from Germany to Syria",
-   "lien": "https://www.fly4free.com/flight-deals/europe/eurowings-launches-four-new-routes-from-germany-to-damascus-syria/",
-   "texte": "German low-cost carrier Eurowings is adding Damascus to its route network for the first time. From January 2027, the airline will operate five direct flights a week to the Syrian capital from four German cities. Tickets are already on sale.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-27T18:44:47.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328656",
-   "titre": "Delta: San Francisco – Bilbao, Spain. $552 (Basic Economy) / $792 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/27/delta-san-francisco-bilbao-spain-552-basic-economy-792-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Bilbao. Pricing will vary slightly depending on routing The $792 fare includes advance seat assignment, normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-27T18:23:31.000Z"
   }
  ]
 }
