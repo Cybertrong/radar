@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-17T01:26:43.666Z",
+ "maj": "2026-12-17T08:32:58.556Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,24 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785967",
+   "titre": "Holiday in Bali, Indonesia for €693 p.p. 🌊 🌴 Flights from Vienna + 9-night stay at well-rated 4* hotel",
+   "lien": "https://www.fly4free.com/flight-deals/europe/holiday-in-bali-from-vienna-e693/",
+   "texte": "Discover the enchanting island of Bali! Book cheap flights from Vienna to Denpasar and accommodation at the well-rated hotel for €693 per person (based on 2 people sharing).",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T08:00:40.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785961",
+   "titre": "HIGH SEASON ☀️ 🌊 Full-service flights from Amsterdam to Phuket, Thailand for €548",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-phuket-e548/",
+   "texte": "Sun-soaked beaches, turquoise waters, and unforgettable adventures are just one flight away. Book now discounted China Southern Airlines & Air India flights to Thailand starting at €548 for a round trip - your dream getaway awaits!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T07:00:58.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=785948",
    "titre": "✨ Recently renovated 4-star hotel in Milan — contemporary design in a historic palazzo for €87/double",
@@ -4509,24 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-11-30T19:23:07.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328847",
-   "titre": "Delta: Phoenix – Marrakech, Morocco. $583 (Basic Economy) / $823 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/delta-phoenix-marrakech-morocco-583-basic-economy-823-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Marrakech. Pricing will vary slightly depending on routing. The $823 fare includes advance seat assignment, normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T19:18:27.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328842",
-   "titre": "jetBlue: New York – Aruba. $265 (Basic Economy) / $333 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/jetblue-new-york-aruba-265-basic-economy-333-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale for nonstop service to Aruba Matrix Airfare Search by ITA Software will price this at $286 (Basic Economy). Use Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T18:53:29.000Z"
   }
  ]
 }
