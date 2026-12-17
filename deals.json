@@ -1,15 +1,15 @@
 {
- "maj": "2026-12-17T16:42:12.946Z",
+ "maj": "2026-12-17T22:13:11.809Z",
  "sources": [
   {
    "nom": "Secret Flying",
    "ok": false,
-   "erreur": "HTTP 524"
+   "erreur": "pas un flux RSS (site protégé ou adresse changée)"
   },
   {
    "nom": "The Flight Deal",
-   "ok": false,
-   "erreur": "HTTP 403"
+   "ok": true,
+   "nb": 16
   },
   {
    "nom": "YDeals",
@@ -28,6 +28,186 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786118",
+   "titre": "🇷🇪 Indian Ocean adventure! Cheap non-stop flights from Paris to Réunion for €499",
+   "lien": "https://www.fly4free.com/flight-deals/europe/cheap-flights-from-paris-to-reunion-e499/",
+   "texte": "Corsair is offering direct flights to Saint-Denis from just €499 return — a very attractive fare for one of the most dramatic islands in the Indian Ocean!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T21:00:28.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786114",
+   "titre": "Full-service flights from Budapest to Seoul, South Korea for €523",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-south-korea-e523/",
+   "texte": "Ready for your next adventure? Discover the vibrant culture, delicious cuisine, and stunning landscapes of South Korea with this excellent Air China!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T20:00:52.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329966",
+   "titre": "Alaska Air: San Francisco – Honolulu, Hawaii (and vice versa). $284 (Basic Economy) / $375 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/alaska-air-san-francisco-honolulu-hawaii-and-vice-versa-284-basic-economy-375-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Honolulu Matrix Airfare Search by ITA Software will price this at $284 (Basic Economy). Use those dates on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T19:53:53.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329962",
+   "titre": "American: Los Angeles – Boston (and vice versa). $245 (Basic Economy) / $375 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/american-los-angeles-boston-and-vice-versa-245-basic-economy-375-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to / from Boston The $375fare is the regular fare which allows for normal size carry-on and personal item Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T19:28:13.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329959",
+   "titre": "Alaska Air: Portland – Miami (and vice versa). $224 (Basic Economy) / $315 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/alaska-air-portland-miami-and-vice-versa-224-basic-economy-315-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Miami Matrix Airfare Search by ITA Software will price this at $277 (Basic Economy). Use those dates on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T19:23:51.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329955",
+   "titre": "Alaska Air: Phoenix – Seattle (and vice versa). $119 (Basic Economy) / $197 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/alaska-air-phoenix-seattle-and-vice-versa-119-basic-economy-197-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Seattle Matrix Airfare Search by ITA Software will price this at $157 (Basic Economy). Use those dates on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T19:18:11.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786103",
+   "titre": "Full-service fligths from London to Xi’an (Terracotta Army), China for £424",
+   "lien": "https://www.fly4free.com/flight-deals/europe/fligths-from-london-to-xian-p424/",
+   "texte": "Fly direct to Xi’an — home of the legendary Terracotta Army — for just £424 return! Enjoy full-service comfort as you journey to one of China’s most breathtaking historic cities.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T19:00:33.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329951",
+   "titre": "Alaska Air: Newark – Seattle (and vice versa). $181 (Basic Economy) / $272 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/alaska-air-newark-seattle-and-vice-versa-181-basic-economy-272-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Seattle Matrix Airfare Search by ITA Software will price this at $245 (Basic Economy). Use those dates on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T18:53:15.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329947",
+   "titre": "United: San Francisco – Kona, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/united-san-francisco-kona-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Kona The $396 fare is a regular economy fare which allows for normal size carry-on and one personal Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T18:23:26.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329943",
+   "titre": "American: Philadelphia – Kauai, Hawaii (and vice versa). $516 (Basic Economy) / $686 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/american-philadelphia-kauai-hawaii-and-vice-versa-516-basic-economy-686-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Kauai The $686 fare is the regular fare which allows for a normal size carry-on and one personal Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T18:13:17.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329938",
+   "titre": "Alaska Air: Seattle – San Diego (and vice versa). $119 (Basic Economy) / $196 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/alaska-air-seattle-san-diego-and-vice-versa-119-basic-economy-196-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from San Diego Matrix Airfare Search by ITA Software will price this at $157 (Basic Economy). Use those dates Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T18:03:51.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786065",
+   "titre": "Bucharest Getaway 💕 Well-rated 4* hotel for €52/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-bucharest-e52-2/",
+   "texte": "Discover Bucharest, Romania’s charming capital, with a budget-friendly getaway at the well-rated 4-star Villa Boutique Lafayette for just €52 per double room! Known for its elegant architecture, lively cafés, beautiful parks and vibrant nightlife, Bucharest is an excellent destination for a romantic escape or a fun weekend away.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T18:00:13.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329934",
+   "titre": "United: Los Angeles – Kona, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/united-los-angeles-kona-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale for nonstop service to/from Kona The $396 fare is a regular economy fare which allows for normal size carry-on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T17:53:52.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329931",
+   "titre": "Alaska Air: Dallas – Seattle (and vice versa). $217 (Basic Economy) / $301 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/alaska-air-dallas-seattle-and-vice-versa-217-basic-economy-301-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Seattle Matrix Airfare Search by ITA Software will price this at $297 (Basic Economy). Use those dates on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T17:43:32.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329924",
+   "titre": "Alaska Air: Chicago – San Diego (and vice versa). $175 (Basic Economy) / $252 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/alaska-air-chicago-san-diego-and-vice-versa-175-basic-economy-252-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from San Diego Matrix Airfare Search by ITA Software will price this at $237 (Basic Economy). Use those dates Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T17:33:30.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329920",
+   "titre": "Alaska Air: Fort Lauderdale – San Diego (and vice versa). $208 (Basic Economy) / $299 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/alaska-air-fort-lauderdale-san-diego-and-vice-versa-208-basic-economy-299-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from San Diego Matrix Airfare Search by ITA Software will price this at $284 (Basic Economy). Use those dates Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T17:23:30.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329917",
+   "titre": "Alaska Air: New York – Maui, Hawaii (and vice versa). $420 (Basic Economy) / $518 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/alaska-air-new-york-maui-hawaii-and-vice-versa-420-basic-economy-518-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Maui Matrix Airfare Search by ITA Software will price this at $435 (Basic Economy). Use those dates on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T17:13:53.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329913",
+   "titre": "American: Boston – Maui, Hawaii (and vice versa). $488 (Basic Economy) / $658 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/american-boston-maui-hawaii-and-vice-versa-488-basic-economy-658-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Maui The $658 fare is the regular fare which allows for a normal size carry-on and one personal Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T17:03:02.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786002",
+   "titre": "Cheap Lufthansa & Austrian flights from Vienna to Toronto, Canada 🍁 for €476",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-toronto-e476/",
+   "texte": "Explore the charm of Canada’s coolest city — stroll through vibrant neighborhoods and marvel at Niagara Falls! Book discounted flights from Austria starting at only €476 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T17:00:44.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329909",
+   "titre": "American: Washington D.C. – Los Angeles (and vice versa). $265 (Basic Economy) / $395 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/17/american-washington-d-c-los-angeles-and-vice-versa-265-basic-economy-395-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to / from Los Angeles The $395 fare is the regular fare which allows for normal size carry-on and Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-17T16:53:26.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=786051",
    "titre": "B&B stay at well-rated 4* hotel Maldives on the island of Maafushi 🏝️ from €68/double",
@@ -4347,186 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-12-01T18:38:38.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328900",
-   "titre": "American: Philadelphia – Palm Springs, California (and vice versa). $280 (Basic Economy) / $410 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/american-philadelphia-palm-springs-california-and-vice-versa-280-basic-economy-410-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to / from Palm Springs, California. Pricing will vary slightly depending on routing. The $410 fare is the regular Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T18:33:28.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328893",
-   "titre": "Alaska Air: Seattle – Boston (and vice versa). $234 (Basic Economy) / $299 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/alaska-air-boston-seattle-and-vice-versa-234-basic-economy-299-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to/from Boston Matrix Airfare Search by ITA Software will price this at $297 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T18:28:39.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328887",
-   "titre": "Delta: Los Angeles – New York (and vice versa). $291 (Basic Economy) / $401 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/delta-los-angeles-new-york-and-vice-versa-291-basic-economy-401-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to/from New York The $401 fare is the regular fare includes advance seat assignment and a normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T18:23:36.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328883",
-   "titre": "American: Dallas – Kauai, Hawaii (and vice versa). $344 (Basic Economy) / $494 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/american-dallas-kauai-hawaii-and-vice-versa-344-basic-economy-494-regular-economy-roundtrip-including-all-taxes-2/",
-   "texte": "A good sale to / from Kauai. Pricing will vary slightly depending on routing The $494 fare is the regular fare which Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T18:18:25.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328879",
-   "titre": "American: Chicago – San Juan, Puerto Rico. $223 (Basic Economy) / $323 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/american-chicago-san-juan-puerto-rico-223-basic-economy-323-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale for nonstop service to San Juan. The $323 fare is the regular fare which allows for normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T18:13:37.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328875",
-   "titre": "American: Miami – Las Vegas, Nevada (and vice versa). $217 (Basic Economy) / $347 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/american-miami-las-vegas-nevada-and-vice-versa-217-basic-economy-347-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale for nonstop service to/from Las Vegas. The $347 fare is the regular fare which allows for normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T18:08:35.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783361",
-   "titre": "EXCELLENT DEAL 🤩 Last-minute full-service direct flights from Bucharest to the Maldives 🏝️ for €571",
-   "lien": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-bucharest-to-the-maldives-e571/",
-   "texte": "If the Maldives is on your travel bucket list, this is a fantastic opportunity to make it happen! Fly directly to this tropical paradise for just €571 return with HiSky Europe, meaning you can enjoy the convenience of a non-stop journey without the hassle of connections. Discover white-sand beaches, turquoise lagoons, swaying palm trees and spectacular Indian Ocean sunsets.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T18:04:12.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328872",
-   "titre": "Alaska Air: New York – Kona, Hawaii (and vice versa). $435 (Basic Economy) / $585 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/alaska-air-new-york-kona-hawaii-and-vice-versa-435-basic-economy-585-regular-economy-roundtrip-including-all-taxes-2/",
-   "texte": "A good sale to/from Kona The $585 fare is a regular economy fare with advance seat assignment and normal size carry-on included Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T18:03:44.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328867",
-   "titre": "Delta: Boston – Reykjavik, Iceland. $378 (Basic Economy) / $618 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/delta-boston-reykjavik-iceland-378-basic-economy-618-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Reykjavik The $618 fare includes advance seat assignment, normal size carry-on and one checked bag. Delta / Air Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T17:58:28.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328863",
-   "titre": "United: Baltimore – Kauai, Hawaii (and vice versa). $460 (Basic Economy) / $630 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/united-baltimore-kauai-hawaii-and-vice-versa-460-basic-economy-630-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to / from Kauai The $630 fare is a regular economy fare that allows for normal size carry-on and Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T17:53:38.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783238",
-   "titre": "Enter Air to open new bases in Poland and Spain and expand its fleet",
-   "lien": "https://www.fly4free.com/news/enter-air-to-open-new-bases-in-poland-and-spain-and-expand-its-fleet/",
-   "texte": "Polish charter airline Enter Air plans to open operating bases in Krakow and Madrid in 2027, while expanding its operations in Romania and Northern Europe. As part of its fleet expansion programme for the coming season, the carrier intends to add seven aircraft, two of which will replace older Boeing 737-800s.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T17:34:48.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783318",
-   "titre": "Sweet hotel bargain in the UAE! Well-rated 4🌟 Grandeur Hotel Al Barsha in Dubai for €47/double",
-   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-dubai-e47/",
-   "texte": "Book a 5-star stay and treat yourself to a little luxury! The lowest rates of a double room are available starting at €47/night.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T17:00:49.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783163",
-   "titre": "South East Asia 4-in-1 trip from Prague & Vienna🌴 🥥 Phuket, Bali, Singapore & Kuala Lumpur for €659",
-   "lien": "https://www.fly4free.com/flight-deals/europe/trip-from-prague-vienna-to-south-east-asia-e659/",
-   "texte": "Visit 4 Asian destinations on a single journey! Book discounted return flights to Phuket and low cost flights to Denpasar (Bali), Singapore and Kuala Lumpur for €659 round trip (including all flights).",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T16:00:54.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783147",
-   "titre": "Well-rated 4✨ XO Hotels Blue Tower in Amsterdam for €60/double",
-   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-amsterdam-e60/",
-   "texte": "Discover Amsterdam from just €60 per night for two! Stay at the well-rated 4-star XO Hotels Blue Tower and enjoy an affordable city break in the Dutch capital. This modern hotel offers comfortable accommodation, air-conditioned rooms, free Wi-Fi and convenient amenities for a relaxing stay.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T14:55:09.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783327",
-   "titre": "Last-minute deal to Sri Lanka! 🌴 🌊 Cheap full-service direct flights from Poland to Colombo from €496",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-sri-lanka-e496/",
-   "texte": "Enter Air is offering discounted flights to Colombo from just €496 return , making Sri Lanka an easy last-minute option for anyone craving beaches, jungle, tea country and a completely different climate.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T13:50:14.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783338",
-   "titre": "Cheap last-minute flights from many European cities to Zanzibar & Mombasa, Kenya 🌴 from €335",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-mombasa-zanzibar-e335/",
-   "texte": "Escape to the tropical shores of East Africa for less ! Whether you're after Zanzibar's white-sand beaches, turquoise waters and laid-back island atmosphere or Mombasa's beautiful coastline and vibrant Swahili culture, these affordable fares make a spontaneous getaway more tempting than ever. Pack your bags and take advantage of these discounted Condor flights starting at only €335 return.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T12:45:52.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783074",
-   "titre": "Airline bankruptcies in 2026: which carriers have stopped flying and how passengers can protect their money",
-   "lien": "https://www.fly4free.com/news/airline-bankruptcies-in-2026-which-carriers-have-stopped-flying-and-how-passengers-can-protect-their-money/",
-   "texte": "From America's Spirit Airlines to Norway's Norse Atlantic Airways, a number of airlines have ceased operations in 2026, while others have entered negotiations with creditors or begun financial restructuring proceedings. Rising fuel costs, mounting debt and geopolitical instability have intensified pressure on the aviation industry. But what should you do if you have already bought your tickets and the airline reports financial difficulties? Should you wait, book an alternative flight or try to get your money back?",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T12:21:32.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783143",
-   "titre": "☀️ Sunny Barcelona escape: 4-star design hotel with outdoor pool for €71/double",
-   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-barcelona-e71/",
-   "texte": "This hotel is best for travellers who don’t want to stay in the busiest part of Barcelona. The Sarrià district feels local, elegant and quieter, with cafés, restaurants, clinics, universities and residential streets nearby. You can still reach the centre by public transport, but the stay itself feels more peaceful.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T12:00:35.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783153",
-   "titre": "Last minute holiday in Gran Canaria for €441 p.p. 🌞 🏖️ Direct flights from Vienna + 8-night stay at sea view aparthotel",
-   "lien": "https://www.fly4free.com/flight-deals/europe/holiday-in-gran-canaria-from-vienna-e441/",
-   "texte": "Excellent price for a sunny escape to the Canary Islands! Book cheap non-stop Ryanair flights from Austria's capital and accommodation at the well-rated aparthotel starting at only €441 per person (based on 2 people sharing).",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T11:00:09.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783216",
-   "titre": "HIGH SEASON ☀️ 🌴 Flights from France & the UK to the sun-kissed Bahamas from €550",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-the-bahamas-e550/",
-   "texte": "Get advantage of the combination of Air Canada flights and reach the unbelievable Bahamas for just €550 with short and smooth connections.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T10:00:26.000Z"
   }
  ]
 }
