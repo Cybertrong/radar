@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-16T18:58:54.900Z",
+ "maj": "2026-12-17T01:26:43.666Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,87 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785948",
+   "titre": "✨ Recently renovated 4-star hotel in Milan — contemporary design in a historic palazzo for €87/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-milan-e87/",
+   "texte": "If you’re looking for a fresh, design-focused base in Milan, this is a particularly interesting option. The property reopened in its current form in October 2026, bringing a completely renewed contemporary look to a historic Milanese building close to Porta Nuova, Corso Como and the city’s modern skyline.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-16T21:00:23.000Z"
+  },
+  {
+   "id": "Flytrippers|https://flytrippers.com/?p=172549",
+   "titre": "RwandAir devient le 52e transporteur aérien partenaire Aéroplan",
+   "lien": "https://flytrippers.com/fr/rwandair-partenaire-aeroplan/",
+   "texte": "Aéroplan nous réservait une petite surprise des Fêtes: un 2e nouveau transporteur aérien partenaire en 2 jours. Ça porte maintenant le total à 52 partenaires!!! Et contrairement à hier, ce nouveau partenaire est bien plus intéressant. RwandAir, le transporteur porte-étendard du Rwanda, a un réseau très intéressant et ses vols sont à prix fixes comme […]",
+   "source": "Flytrippers",
+   "dollar": "CAD",
+   "date": "2026-12-16T20:32:48.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785838",
+   "titre": "Belize to get its first-ever scheduled flights to Europe",
+   "lien": "https://www.fly4free.com/flight-deals/europe/belize-to-get-its-first-ever-scheduled-flights-to-europe/",
+   "texte": "Caribbean islands, one of the world’s largest coral reefs, ancient Maya cities and tropical rainforests – from next winter, European travellers will find it easier to reach this lesser-known Central American destination. German carrier Discover Airlines is launching flights between Frankfurt and Belize City.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-16T20:02:21.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785938",
+   "titre": "🌊🐠 Maldives from €513 return! Etihad flights from several European cities",
+   "lien": "https://www.fly4free.com/flight-deals/europe/etihad-flights-from-europe-to-the-maldives-e513/",
+   "texte": "Swap city life for turquoise lagoons, white-sand beaches and some of the clearest water in the Indian Ocean. Etihad Airways is offering return flights to Malé from just €513, making the Maldives a very tempting option for a proper tropical escape.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-16T20:00:36.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329905",
+   "titre": "United: San Francisco – Maui, Hawaii (and vice versa). $284 (Basic Economy) / $414 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/16/united-san-francisco-maui-hawaii-and-vice-versa-284-basic-economy-414-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Maui The $414 fare is a regular economy fare which allows for a normal size carry-on and one Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-16T19:53:37.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329901",
+   "titre": "Delta: Los Angeles – Kauai, Hawaii (and vice versa). $266 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/16/delta-los-angeles-kauai-hawaii-and-vice-versa-266-basic-economy-396-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Kauai The $396 fare is the regular fare includes advance seat assignment and a normal size carry-on Delta Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-16T19:28:31.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329896",
+   "titre": "Alaska Air: Portland – Newark (and vice versa). $224 (Basic Economy) / $315 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/16/alaska-air-portland-newark-and-vice-versa-224-basic-economy-315-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Newark Matrix Airfare Search by ITA Software will price this at $307 (Basic Economy). Use those dates on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-16T19:23:50.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329892",
+   "titre": "American: Phoenix – Honolulu, Hawaii (and vice versa). $344 (Basic Economy) / $596 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/16/american-phoenix-honolulu-hawaii-and-vice-versa-344-basic-economy-596-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from Honolulu The $596 fare is the regular fare which allows for a normal size carry-on and one personal Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-16T19:18:09.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785927",
+   "titre": "🌴🦁 Red Sea + African safari in one trip! Hurghada & Kenya from Budapest for €452 with direct flights",
+   "lien": "https://www.fly4free.com/flight-deals/europe/budapest-to-kenya-and-hurghada/",
+   "texte": "This itinerary combines two completely different holidays: start with a few easy days of Red Sea sunshine in Hurghada, then continue to Kenya for nine nights of city life, wildlife and proper safari experiences.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-16T19:00:34.000Z"
+  },
   {
    "id": "The Flight Deal|https://www.theflightdeal.com/?p=329887",
    "titre": "American: New York – San Francisco (and vice versa). $245 (Basic Economy) / $355 (Regular Economy). Roundtrip, including all Taxes",
@@ -4446,87 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-11-30T18:53:29.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783200",
-   "titre": "🇨🇳 Beijing from £327 return! Full-service Royal Jordanian flights from London with checked baggage",
-   "lien": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-london-to-beijing-p327/",
-   "texte": "Looking for an affordable way to visit one of Asia’s most fascinating capitals? Royal Jordanian is offering return flights from London to Beijing from just £327, with checked baggage included.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-30T18:30:59.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328838",
-   "titre": "Alaska Air: San Francisco – Kauai, Hawaii (and vice versa). $256 (Basic Economy) / $386 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/alaska-air-san-francisco-kauai-hawaii-and-vice-versa-256-basic-economy-386-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to / from Kauai The $386 fare is the regular fare includes advance seat assignment and normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T18:23:59.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328835",
-   "titre": "Delta: Philadelphia – Marrakech, Morocco. $571 (Basic Economy) / $811 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/delta-philadelphia-marrakech-morocco-571-basic-economy-811-regular-economy-roundtrip-including-all-taxes-2/",
-   "texte": "A good sale to Marrakech. Pricing will vary slightly depending on routing. The $811 fare includes advance seat assignment, normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T18:13:18.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328831",
-   "titre": "Scandinavian Airlines: Seattle – Bergen, Norway. $397 (Basic Economy) / $482 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/scandinavian-airlines-seattle-bergen-norway-397-basic-economy-482-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Bergen Matrix Airfare Search by ITA Software will price this at $411 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T18:03:29.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328827",
-   "titre": "American: Los Angeles – Budapest, Hungary. $538 (Basic Economy) / $778 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/american-los-angeles-budapest-hungary-538-basic-economy-778-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Budapest. Pricing will vary slightly depending on routing. American / British Airways / Finnair / Iberia’s $778 fare Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T17:53:51.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328823",
-   "titre": "Iberia: Dallas – Porto, Portugal. $568 (Basic Economy) / $808 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/iberia-dallas-porto-portugal-568-basic-economy-808-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Porto Matrix Airfare Search by ITA Software will price this at $596 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T17:43:19.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328818",
-   "titre": "American: Chicago – Florence, Italy. $547 (Basic Economy) / $787 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/american-chicago-florence-italy-547-basic-economy-787-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Florence. Pricing will vary slightly depending on routing. American / British Airways / Finnair / Iberia’s $787 fare Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T17:33:10.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328814",
-   "titre": "American: Miami – Venice, Italy. $527 (Basic Economy) / $767 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/american-miami-venice-italy-527-basic-economy-767-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Venice. Pricing will vary slightly depending on routing. American / British Airways / Finnair / Iberia’s $767 fare Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T17:23:25.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328810",
-   "titre": "Scandinavian Airlines: New York – Brussels, Belgium. $413 (Basic Economy) / $673 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/scandinavian-airlines-new-york-brussels-belgium-413-basic-economy-673-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Brussels Matrix Airfare Search by ITA Software will price this at $427 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T17:13:09.000Z"
   }
  ]
 }
