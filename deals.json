@@ -1,15 +1,15 @@
 {
- "maj": "2026-12-17T08:32:58.556Z",
+ "maj": "2026-12-17T16:42:12.946Z",
  "sources": [
   {
    "nom": "Secret Flying",
    "ok": false,
-   "erreur": "pas un flux RSS (site protégé ou adresse changée)"
+   "erreur": "HTTP 524"
   },
   {
    "nom": "The Flight Deal",
-   "ok": true,
-   "nb": 16
+   "ok": false,
+   "erreur": "HTTP 403"
   },
   {
    "nom": "YDeals",
@@ -28,6 +28,87 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786051",
+   "titre": "B&B stay at well-rated 4* hotel Maldives on the island of Maafushi 🏝️ from €68/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-maafushi-e68-3/",
+   "texte": "Discover the Maldives without spending a fortune! Enjoy a B&B stay at a well-rated 4-star hotel on Maafushi Island from just €68 per night for two people. This beautiful tropical island offers white-sand beaches, turquoise waters, exciting excursions and plenty of opportunities for snorkelling. An affordable way to experience the magic of the Maldives while enjoying comfortable accommodation and breakfast included!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T16:00:33.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786068",
+   "titre": "PEGASUS SALE 🔥 Cheap flights from many European cities to many destinations across the Middle East, Egypt & Central Asia from €113",
+   "lien": "https://www.fly4free.com/flight-deals/europe/pegasus-sale-from-europe-to-middle-east-egypt-central-asia/",
+   "texte": "Looking for your next adventure? Pegasus Airlines is running a limited-time sale on flights to many exciting destinations — starting at only €113 round trip! Whether you’re chasing history, beaches, food, or culture, this is the perfect chance to travel more while spending less.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T15:00:34.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786043",
+   "titre": "Fares down💥 Cheap flights from Prague to Phuket & Bangkok, Thailand 🌴 from €462",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-prague-to-thailand-e462/",
+   "texte": "Score an unbeatable travel bargain with discounted Air Arabia flights t starting from just €462 return — an incredible price for a long-haul adventure to one of Asia’s most exciting destinations. This limited flight deal is perfect for travelers dreaming of vibrant street life, golden temples, and world-famous cuisine without overspending.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T14:00:56.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786028",
+   "titre": "Winter escape in the UAE 😎 ☀️ Cheap full-service flights from Rome, Zurich & Vienna to Abu Dhabi from €281",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-rome-vienna-to-abu-dhabi-e281/",
+   "texte": "Whether you're craving warm sunshine, luxury shopping, or stunning desert landscapes, Abu Dhabi is the perfect destination for your next adventure. Royal Jordanian is offering discounted flights to the UAE starting at only €281 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T13:00:05.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785955",
+   "titre": "Thailand will charge tourists to enter. Here’s how much, and when",
+   "lien": "https://www.fly4free.com/news/thailand-to-introduce-new-tourist-fee/",
+   "texte": "Travelling to Thailand is set to become more expensive. The Thai government has approved a new tourist fee of 450 baht (around €12.40) per person. The fee will initially apply to tourists arriving by air before being extended to those entering the country by land or sea. However, it will also include insurance coverage.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T12:48:36.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786023",
+   "titre": "Top-rated 4🌟 Spark by Hilton Vienna Donaustadt for €63/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-vienna-e63-3/",
+   "texte": "Check out this bargain offer! If you plan to visit the capital of Austria consider booking a double room at the highly rated 4* hotel at a discounted price of only €63/night.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T11:55:15.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786011",
+   "titre": "Tropical Xmas in Kenya 🎅 🌴 Full-service direct charter flights from Warsaw to Mombasa for €331",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-warsaw-to-mombasa-e379/",
+   "texte": "Swap winter coats for swimsuits with a tropical Christmas escape to Kenya! Enjoy full-service, direct charter flights from Warsaw to Mombasa for just €331 return with Enter Air. Discover Kenya’s beautiful coastline, palm-fringed beaches, warm Indian Ocean waters and fascinating local culture.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T10:50:18.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785987",
+   "titre": "Full-service flights from Budapest & Warsaw to Macau 🇲🇴 from €514",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-warsaw-to-macau-e514/",
+   "texte": "This fascinating destination blends Portuguese heritage with Chinese traditions, creating a unique atmosphere you won't find anywhere else in Asia. Book now these discounted China Eastern, China Southern, or Air China & Air Macau flights to Macau before this deal takes off!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T10:00:07.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=785965",
+   "titre": "Turkish Airlines flights from many European cities to Bangkok, Thailand from €518",
+   "lien": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-europe-to-bangkok-e518/",
+   "texte": "Turkish Airlines are offering discounted flights to Thailand with checked bags included! Book tickets starting at only €518 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-17T09:00:14.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=785967",
    "titre": "Holiday in Bali, Indonesia for €693 p.p. 🌊 🌴 Flights from Vienna + 9-night stay at well-rated 4* hotel",
@@ -4446,87 +4527,6 @@
    "source": "Fly4free",
    "dollar": "USD",
    "date": "2026-12-01T10:00:26.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783261",
-   "titre": "Prices down 💥 High Season full-service flights from Budapest to Laos & Cambodia from €527",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-laos-cambodia-e527/",
-   "texte": "Discover the wonders of Southeast Asia during the high season with discounted China Southern Airlines to Vientiane and Phnom Penh from just €527 return! Explore the magnificent temples of Angkor Wat, wander through the charming streets of Luang Prabang, cruise along the Mekong River and experience the region's fascinating culture. From ancient heritage and breathtaking landscapes to delicious local cuisine, this is a fantastic opportunity to discover two unforgettable destinations.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T09:00:17.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783268",
-   "titre": "South Africa deal! 🦒 Cheap flights from many European cities to Cape Town from €427",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-cape-town-e427/",
-   "texte": "Escape to one of the world’s most spectacular destinations with discounted Condor flights to Cape Town from just €427 return. Framed by the iconic Table Mountain and surrounded by the Atlantic Ocean, Cape Town is a city where breathtaking landscapes, vibrant culture, and unforgettable wildlife experiences come together.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T08:00:53.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783226",
-   "titre": "Full-service flights from Budapest to Sydney, Australia for €662",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-budapest-to-australia-e662/",
-   "texte": "Fancy a trip to the other side of the world? China Southern Airlines are offering affordable flights to Sydney starting at €662 for a round trip. Explore Sydney's vibrant neighbourhoods, soak up the sunshine at its famous beaches and experience the unique Australian lifestyle. A great fare for an unforgettable adventure Down Under!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T07:00:15.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783210",
-   "titre": "South Africa’s calling 🦒 🦁 Cheap flights from Vienna to Cape Town for €455",
-   "lien": "https://www.fly4free.com/flight-deals/europe/from-vienna-to-cape-town-e455/",
-   "texte": "If you want a trip that combines city life, dramatic coastlines, vineyards, mountains and safari, South Africa is one of the most varied long-haul destinations you can choose. Condor is offering return flights from Vienna to Cape Town from just €455, making it a very attractive starting point for a proper South African adventure.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-30T21:00:48.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783205",
-   "titre": "🌿 A secret garden in central Porto — stylish boutique The Editory hotel from €72/double",
-   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-porto-editory/",
-   "texte": "If you like city hotels with a little more personality, this is a particularly charming option. Hidden in Porto’s Baixa district, the property combines contemporary interiors with plants, natural materials and a secluded outdoor garden — creating a surprisingly peaceful atmosphere while keeping you close to the city centre.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-11-30T20:00:01.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328859",
-   "titre": "Alaska Air: San Francisco – Kona, Hawaii (and vice versa). $256 (Basic Economy) / $386 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/alaska-air-san-francisco-kona-hawaii-and-vice-versa-256-basic-economy-386-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to/from Kona The $386 fare is the regular fare includes advance seat assignment and normal size carry-on Alaska Air Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T19:53:51.000Z"
-  },
-  {
-   "id": "Flytrippers|https://flytrippers.com/?p=171826",
-   "titre": "Survol de mon voyage en Mauritanie",
-   "lien": "https://flytrippers.com/fr/mauritanie-survol-voyage-kevin-2026/",
-   "texte": "J’ai passé 12 jours en Mauritanie en septembre 2024. Ça faisait partie de notre 2e voyage par voie terrestre en Afrique de l’Ouest cette année-là, du Sénégal jusqu’au Maroc. On a eu une météo complètement folle dans le désert (de la pluie qu’ils n’ont jamais normalement) et on a voyagé sur le dessus du fameux […]",
-   "source": "Flytrippers",
-   "dollar": "CAD",
-   "date": "2026-11-30T19:41:41.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328855",
-   "titre": "Alaska Air: Los Angeles – Kona, Hawaii (and vice versa). $256 (Basic Economy) / $376 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/alaska-air-los-angeles-kona-hawaii-and-vice-versa-256-basic-economy-376-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to/from Kona The $376 fare is the regular fare includes advance seat assignment and normal size carry-on Alaska Air Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T19:28:15.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328851",
-   "titre": "Delta: Portland – Porto, Portugal. $570 (Basic Economy) / $810 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/11/30/delta-portland-porto-portugal-570-basic-economy-810-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Porto. Pricing will vary slightly depending on routing. The $810 fare includes advance seat assignment, a normal size Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-11-30T19:23:07.000Z"
   }
  ]
 }
