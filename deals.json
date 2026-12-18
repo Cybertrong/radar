@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T08:25:25.034Z",
+ "maj": "2026-12-18T16:21:12.820Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,78 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786140",
+   "titre": "Winter sun in the Gulf: Jazeera Airways adds flights from Kraków and Prague",
+   "lien": "https://www.fly4free.com/flight-deals/europe/winter-sun-in-the-gulf-jazeera-airways-adds-flights-from-krakow-and-prague/",
+   "texte": "Travellers from Central Europe now have more options for a winter getaway on the Persian Gulf coast. Kuwaiti low-cost carrier Jazeera Airways has launched its first-ever winter flights from Kraków and Prague to Kuwait. The new services also open up opportunities to travel to India and Nepal with a stopover in Kuwait.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-18T15:47:21.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786111",
+   "titre": "💺🌴 Business Class to Zanzibar for €1649 return! Flat-bed flights from Paris",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-zanzibar-business-class/",
+   "texte": "This is a very interesting Business Class fare to East Africa: Paris → Kigali → Zanzibar and back for €1649 return, with Business Class on every sector. The best part is the long-haul flight. The Paris–Kigali sector takes around 8.5 hours and is scheduled on an Airbus A330, while Kigali–Zanzibar takes around 2.5 hours on a Boeing 737-800.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-18T15:00:04.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786204",
+   "titre": "DON’T MISS 🚨 Open-jaw full-service flights from Vienna to Bangkok, Thailand from €385",
+   "lien": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-to-bangkok-from-vienna/",
+   "texte": "Get advantage of these discounted open-jaw flights to Bangkok with Saudia from just €385! The cheapest return flights are to Frankfurt, Geneva, and Munich.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-18T13:22:20.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786144",
+   "titre": "🌵🌊 A completely different Mexico! Baja California from Europe from €462 return",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-baja-california-e462/",
+   "texte": "If you want Mexico without the typical all-inclusive Caribbean vibe, Baja California feels like another world. Condor is offering return flights from several European cities from just €462, making it a great excuse for a road trip through desert landscapes, Pacific beaches and some of Mexico’s best marine-life spots.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-18T13:00:58.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786127",
+   "titre": "❤️‍🔥 4-star Lisbon stay with seriously bold interiors — from just €81/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-stylish-hotel-in-lisbon-e81/",
+   "texte": "If you’re tired of beige rooms and safe, minimalist hotels, this one goes completely in the opposite direction. Think deep reds, velvet textures, dramatic curtains, neon details and theatrical styling — somewhere between burlesque glamour, contemporary art and a playful romantic hideaway.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-18T11:30:57.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786173",
+   "titre": "Red Sea escape 🌊 🐠 Holiday in Hurghada, Egypt for €381 p.p: Flights from Prague + 7-night All Inclusive stay at well-rated 4* resort",
+   "lien": "https://www.fly4free.com/flight-deals/europe/holiday-in-hurghada-from-prague-e381/",
+   "texte": "Plan a winter escape to sunny Red Sea coasts! Book Pegasus or direct Smartwings flights and a stay at the 4* resort with all meals and drinks included from only €381 per person (based on 2 people sharing).",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-18T10:25:18.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786168",
+   "titre": "Winter escape to Cape Verde 🏝️ Cheap direct flights from Brussels to the island of Boa Vista for €283",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-to-boa-vista-e283-2/",
+   "texte": "Sun, sea, and adventure await — don’t miss this excellent deal! TUI is offering discounted flights to Cape Verde starting at only €283 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-18T09:30:06.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786157",
+   "titre": "HIGH SEASON ☀️ 🌴 Flights from several European cities to Sri Lanka from €536",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-sri-lanka-e541/",
+   "texte": "Whether you're after relaxing days by the Indian Ocean or unforgettable adventures inland, Sri Lanka promises an incredible holiday experience. Air Arabia is offering affordable flights to Colombo for €536 for a round trip!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-18T08:35:46.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=786154",
    "titre": "Full-service flights from Paris to Bali, Indonesia 🌴 for €576",
@@ -4455,78 +4527,6 @@
    "source": "Fly4free",
    "dollar": "USD",
    "date": "2026-12-01T21:00:12.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783303",
-   "titre": "Cheap Turkish Airlines flights from Bucharest to New York 🗽 for €477",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-new-york-e477/",
-   "texte": "Now’s your chance to experience the energy of NYC without breaking the bank! Take advantage of these discounted Turkish Airlines flights to New York (JFK) starting at only €477 for a round trip.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T20:00:50.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328927",
-   "titre": "Alaska Air: San Francisco – Orlando, Florida (and vice versa). $174 (Basic Economy) / $239 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/alaska-air-san-francisco-orlando-florida-and-vice-versa-174-basic-economy-239-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to/from Orlando Matrix Airfare Search by ITA Software will price this at $297 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T19:53:01.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328923",
-   "titre": "Alaska Air: Los Angeles – Liberia, Costa Rica. $350 (Basic Economy) / $480 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/alaska-air-los-angeles-liberia-costa-rica-350-basic-economy-480-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to the Guanacaste province of Costa Rica. The $480 fare is the regular fare includes advance seat assignment and Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T19:28:53.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328919",
-   "titre": "Alaska Air: Portland – Miami (and vice versa). $184 (Basic Economy) / $249 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/alaska-air-portland-miami-and-vice-versa-184-basic-economy-249-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to/from Miami Matrix Airfare Search by ITA Software will price this at $317 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T19:23:37.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328915",
-   "titre": "American: Phoenix – Fort Lauderdale (and vice versa). $237 (Basic Economy) / $357 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/american-phoenix-fort-lauderdale-and-vice-versa-237-basic-economy-357-regular-economy-roundtrip-including-all-taxes-2/",
-   "texte": "A good sale to/from Fort Lauderdale The $357 fare is the regular fare which allows for normal size carry-on and personal item Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T19:18:55.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783360",
-   "titre": "China extends visa-free entry for citizens of 49 countries until the end of 2028",
-   "lien": "https://www.fly4free.com/flight-deals/europe/china-extends-visa-free-entry-for-citizens-of-49-countries-until-the-end-of-2028/",
-   "texte": "China has extended its visa-free policy for citizens of 49 countries, including Poland, Germany, France, the United Kingdom, Canada and Australia, for another two years. Travellers from these countries will be able to visit China without a visa for stays of up to 30 days until 31 December 2028 inclusive.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T19:14:30.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783232",
-   "titre": "BEST SEASON ☀️ 😎 Cheap full-service flights from Brussels and Milan to Malaysia & Thailand from €422. Open-jaw from €447",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-brussels-and-milan-to-malaysia-thailand-e422/",
-   "texte": "Looking for an exotic escape or an unforgettable adventure in Southeast Asia? Take advantage of this incredible flight deal: fly Hainan Airlines to Kuala Lumpur, Phuket, or Bangkok starting at only €422 roundtrip with checked bags included.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-01T19:00:35.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328910",
-   "titre": "Alaska Air: New York – Portland, Oregon (and vice versa). $189 (Basic Economy) / $254 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/alaska-air-new-york-portland-oregon-and-vice-versa-189-basic-economy-254-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to/from Portland Matrix Airfare Search by ITA Software will price this at $297 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T18:53:20.000Z"
   }
  ]
 }
