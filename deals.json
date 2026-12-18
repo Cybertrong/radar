@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-18T01:32:41.434Z",
+ "maj": "2026-12-18T08:25:25.034Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,15 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786154",
+   "titre": "Full-service flights from Paris to Bali, Indonesia 🌴 for €576",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bali-e576/",
+   "texte": "Dreaming of the ultimate tropical getaway? China Southern Airlines are offering discounted flights to Denpasar, with roundtrip fares starting from just €576 - a superb value for travel to Indonesia’s premier island escape!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-18T07:42:41.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=786118",
    "titre": "🇷🇪 Indian Ocean adventure! Cheap non-stop flights from Paris to Réunion for €499",
@@ -4518,15 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-12-01T18:53:20.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=328904",
-   "titre": "Alaska Air: San Francisco – New York (and vice versa). $185 (Basic Economy) / $250 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/01/alaska-air-san-francisco-new-york-and-vice-versa-185-basic-economy-250-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to/from New York Matrix Airfare Search by ITA Software will price this at $291 (Basic Economy). Use those dates Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-01T18:38:38.000Z"
   }
  ]
 }
