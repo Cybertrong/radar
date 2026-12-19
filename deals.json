@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-19T01:23:40.246Z",
+ "maj": "2026-12-19T08:01:45.812Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -14,7 +14,7 @@
   {
    "nom": "YDeals",
    "ok": false,
-   "erreur": "HTTP 403"
+   "erreur": "HTTP 404"
   },
   {
    "nom": "Fly4free",
