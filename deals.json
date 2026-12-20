@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T05:14:32.416Z",
+ "maj": "2026-12-20T12:32:35.998Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,51 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786519",
+   "titre": "B&B stay at the luxurious 5✨ Hilton Prague Atrium for €70/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/5-star-hilton-hotel-in-prague-e70/",
+   "texte": "Discover Prague in style with an exceptional stay at the luxurious 5-star Hilton Prague Atrium for just €70 per double room. This fantastic B&B deal combines premium comfort, an excellent city-centre location and the high standards you would expect from one of Prague’s most renowned luxury hotels.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-20T12:00:41.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786511",
+   "titre": "HIGH SEASON ☀️ Cheap full-service flights from Frankfurt to Cambodia for €528",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-frankfurt-to-cambodia-e528/",
+   "texte": "Take advantage of an exceptional China Southern Airlines deal and fly in comfort to the enchanting landscapes of Cambodia starting at only €528 return.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-20T11:00:41.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786497",
+   "titre": "Full-service direct flights from Amsterdam to Mumbai, India from €491",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-amsterdam-to-mumbai-e491/",
+   "texte": "Discover the vibrant colors and rich culture of India with these discounted Indigo flights to Mumbai from €491 for a round trip!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-20T10:00:51.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786469",
+   "titre": "Full-service flights from many European cities to Sri Lanka 🌴 from £480/€529",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-europe-to-sri-lanka-e529/",
+   "texte": "It’s your moment to discover paradise! Take advantage of discounted Gulf Air flights to Colombo starting at just €529 return. Step into a world of adventure, history, and natural beauty.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-20T09:00:47.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786461",
+   "titre": "HIGH SEASON ☀️ Full-service flights from Paris to Bangkok, Thailand for €570",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-bangkok-e570/",
+   "texte": "China Eastern Airlines are offering discounted fares from France to the capital of Thailand! Book tickets starting at only €570 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-20T08:00:14.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=786456",
    "titre": "Cheap flights from Vienna to Mumbai, India for €385",
@@ -4482,51 +4527,6 @@
    "source": "Fly4free",
    "dollar": "USD",
    "date": "2026-12-03T19:04:17.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329041",
-   "titre": "Iberia: New York – Madrid, Spain. $469 (Basic Economy) / $709 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/03/iberia-new-york-madrid-spain-469-basic-economy-709-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale for nonstop service to Madrid. Matrix Airfare Search by ITA Software will price this at $497 (Basic Economy). Use Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-03T18:53:02.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329037",
-   "titre": "United: San Francisco – Milan, Italy. $526 (Basic Economy) / $766 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/03/united-san-francisco-milan-italy-526-basic-economy-766-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Milan. Pricing will vary slightly depending on routing. United and its partners Air Canada, Austrian, Lufthansa and Swiss Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-03T18:23:59.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329033",
-   "titre": "American / Finnair: Philadelphia – Helsinki, Finland. $518 (Basic Economy) / $758 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/03/american-finnair-philadelphia-helsinki-finland-518-basic-economy-758-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Helsinki. Pricing will vary slightly depending on routing American / British Airways / Finnair / Iberia’s $758 fare Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-03T18:13:49.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329029",
-   "titre": "United: Seattle – Zurich, Switzerland. $538 (Basic Economy) / $778 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/03/united-seattle-zurich-switzerland-538-basic-economy-778-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Zurich. Pricing will vary slightly depending on routing. United and its partners Air Canada, Austrian, Lufthansa and Swiss Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-03T18:03:59.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=783550",
-   "titre": "Cheap full-service flights from many European cities to the Philippines 🏝️ from €457",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-the-philippines-e457/",
-   "texte": "A tropical holiday in the Philippines doesn’t have to cost a fortune! Oman Air is offering discounted return flights to Manila starting at €457, offering an excellent opportunity to visit one of Asia’s most beautiful destinations for less.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-03T18:00:35.000Z"
   }
  ]
 }
