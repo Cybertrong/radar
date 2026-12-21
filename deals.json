@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-20T23:40:33.952Z",
+ "maj": "2026-12-21T05:51:15.548Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,15 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Flytrippers|https://flytrippers.com/?p=172632",
+   "titre": "Meilleures utilisations de certificats Hilton: 40 exemples d’hôtels à 1000$+ par nuit",
+   "lien": "https://flytrippers.com/fr/meilleures-utilisations-certificat-hilton/",
+   "texte": "Le certificat de nuit gratuite Hilton est incroyable et vaut facilement 2000$+! C’est l’un des meilleurs deals de récompenses pour les voyageurs canadiens, parce qu’il est complètement non plafonné!!! Tu peux l’utiliser dans N’IMPORTE LEQUEL des 9000+ hôtels Hilton, incluant certains des établissements les plus luxueux au monde. Je veux te donner quelques exemples concrets […]",
+   "source": "Flytrippers",
+   "dollar": "CAD",
+   "date": "2026-12-21T02:04:03.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=786634",
    "titre": "BEST SEASON 🌴 British Airways direct flights from London to exotic Saint Lucia 🏝️ for £527",
@@ -4518,15 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-12-04T17:53:52.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329084",
-   "titre": "Delta: Dallas – New Delhi, India. $841 (Basic Economy) / $991 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/04/delta-dallas-new-delhi-india-841-basic-economy-991-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to New Delhi. Pricing will vary slightly depending on routing. The $991 fare includes advance seat assignments, a normal Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-04T17:43:11.000Z"
   }
  ]
 }
