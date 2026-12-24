@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T00:28:37.867Z",
+ "maj": "2026-12-24T08:57:58.862Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,24 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787216",
+   "titre": "Full-service Vietnam Airlines direct flights from London to Hanoi or Ho Chi Minh from £574",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-vietnam-p574-2/",
+   "texte": "Plan your holiday in Vietnam and get advantage of these discounted Vietnam Airlines fares starting at only £574 return!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-24T08:00:09.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787166",
+   "titre": "PEAK SEASON 😎 Cheap full-service flights from Vienna to Phuket & Bangkok, Thailand from €571",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-thailand-e571/",
+   "texte": "Fantastic chance to fly to Thailand on a budget! Air China is offering discounted flights from Vienna to Bangkok starting at only €571 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-24T07:00:38.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=787181",
    "titre": "British Airways direct flights from London to Buenos Aires for £696",
@@ -4509,24 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-12-07T18:03:04.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329280",
-   "titre": "Korean Air: Los Angeles – Hanoi, Vietnam. $771. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/07/korean-air-los-angeles-hanoi-vietnam-771-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Hanoi Vietnam introduced a new e-Visa system – take advantage of it. Its the cheapest option. Sample Travel Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-07T17:53:58.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329275",
-   "titre": "Delta: Dallas – Dubai, United Arab Emirates. $852. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/07/delta-dallas-dubai-united-arab-emirates-852-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Dubai. Pricing will vary slightly depending on routing Sample Travel Date: January 21st – 28th, 2027 This is Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-07T17:43:53.000Z"
   }
  ]
 }
