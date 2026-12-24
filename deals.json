@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-24T17:19:40.740Z",
+ "maj": "2026-12-24T23:02:34.480Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,132 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330396",
+   "titre": "Korean Air: San Francisco – Angeles, Philippines. $816. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/korean-air-san-francisco-angeles-philippines-816-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Angeles Sample Travel Date: April 5th – 14th, 2027 This is just ONE SAMPLE travel date, for more Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T19:53:37.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330392",
+   "titre": "Delta: Los Angeles – West Palm Beach, Florida (and vice versa). $240 (Basic Economy) / $350 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/delta-los-angeles-west-palm-beach-florida-and-vice-versa-240-basic-economy-350-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to/from West Palm Beach The $350 fare is the regular fare includes advance seat assignment and a normal size Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T19:28:46.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330388",
+   "titre": "Delta: Portland – Gothenburg, Sweden. $671 (Basic Economy) / $931 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/delta-portland-gothenburg-sweden-671-basic-economy-931-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Gothenburg. Pricing can vary slightly depending on routing The $931 fare includes advance seat assignment, a normal size Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T19:23:46.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330384",
+   "titre": "Delta: Phoenix – Gothenburg, Sweden. $725 (Basic Economy) / $985 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/delta-phoenix-gothenburg-sweden-725-basic-economy-985-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Gothenburg. Pricing will vary slightly depending on routing. The $985 fare includes advance seat assignment, a normal size Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T19:18:43.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330380",
+   "titre": "Delta: New York – Mumbai, India. $817 (Basic Economy) / $967 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/delta-new-york-mumbai-india-817-basic-economy-967-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Mumbai. Pricing will vary slightly depending on routing. The $967 fare includes advance seat assignment, normal size carry-on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T18:53:10.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330376",
+   "titre": "Delta / KLM Royal Dutch: San Francisco – Dubrovnik, Croatia. $740 (Basic Economy) / $1,000 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/delta-klm-royal-dutch-san-francisco-dubrovnik-croatia-740-basic-economy-1000-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Dubrovnik. Pricing will vary slightly depending on routing. The $1,000 fare includes advance seat assignment, a normal size Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T18:23:32.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330372",
+   "titre": "Delta: Philadelphia – Seoul, South Korea. $956 (Basic Economy) / $1,236 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/delta-philadelphia-seoul-south-korea-956-basic-economy-1236-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Seoul Delta’s $1,236 fare is a regular economy fare with TWO checked bags and normal size carry-on Delta Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T18:13:02.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330368",
+   "titre": "Singapore Air: Seattle – Bali, Indonesia. $737. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/singapore-air-seattle-bali-indonesia-737-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Bali Matrix Airfare Search by ITA Software will price this at $720. Use those dates on Singapore Air Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T18:03:16.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787337",
+   "titre": "Turkish Airlines flights from Budapest, Brussels & Berlin to South Korea from €586",
+   "lien": "https://www.fly4free.com/flight-deals/europe/turkish-airlines-flights-from-budapest-brussels-berlin-to-south-korea-e586/",
+   "texte": "Discover South Korea! Turkish Airlines are offering discounted flights to Seoul starting at €586 for a round trip with checked bags included.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-24T18:00:45.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330364",
+   "titre": "Scandinavian Air: Los Angeles – Stavanger, Norway. $590 (Basic Economy) / $690 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/scandinavian-air-los-angeles-stavanger-norway-590-basic-economy-690-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Stavanger Matrix Airfare Search by ITA Software will price this at $604 (Basic Economy). Use those dates on Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T17:53:36.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330360",
+   "titre": "Cathay Pacific: Dallas – Phnom Penh, Cambodia. $876. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/cathay-pacific-dallas-phnom-penh-cambodia-876-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Phnom Penh Matrix Airfare Search by ITA Software will price this at $909. Use those dates on Expedia Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T17:43:21.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330356",
+   "titre": "Qatar Airways: Chicago – Almaty, Kazakhstan. $927. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/qatar-airways-chicago-almaty-kazakhstan-927-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Almaty Matrix Airfare Search by ITA Software will price this at $941. Use those dates on Qatar Airways Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T17:33:08.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330351",
+   "titre": "Delta: Miami – Seoul, South Korea. $956 (Basic Economy) / $1,256 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/24/delta-miami-seoul-south-korea-956-basic-economy-1256-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Seoul Delta’s $1,256 fare is a regular economy fare with TWO checked bags and normal size carry-on Delta Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-24T17:23:30.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=786785",
+   "titre": "You couldn’t make it up! 10 incredible Christmas air travel stories 🎄🎁",
+   "lien": "https://www.fly4free.com/news/you-couldnt-make-it-up-10-incredible-christmas-air-travel-stories-%f0%9f%8e%84%f0%9f%8e%81/",
+   "texte": "A six-year-old boy who unwittingly found himself living out the plot of Home Alone 2. A cat who took 64 flights while her owners were searching for her. A teenage girl who survived a plane crash and found her own way out of the Amazon rainforest. And more than 200 passengers for whom Christmas Day simply disappeared from the calendar.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-24T17:15:55.000Z"
+  },
   {
    "id": "The Flight Deal|https://www.theflightdeal.com/?p=330347",
    "titre": "Korean Air: New York – Jakarta, Indonesia. $879. Roundtrip, including all Taxes",
@@ -4401,132 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-12-08T18:13:58.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329351",
-   "titre": "Air Canada: Seattle – Halifax, Canada. $310 (Basic Economy) / $396 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/08/air-canada-seattle-halifax-canada-353-basic-economy-461-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Halifax Matrix Airfare Search by ITA Software will price this at $361 (Basic Economy). Use those dates on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-08T18:03:11.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329347",
-   "titre": "Korean Air: Los Angeles – Taipei, Taiwan. $762. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/08/korean-air-los-angeles-taipei-taiwan-762-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Taipei Matrix Airfare Search by ITA Software will price this at $797. Use those dates on Expedia should Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-08T17:53:40.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329343",
-   "titre": "Korean Air: Dallas – Cebu, Philippines. $834. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/08/korean-air-dallas-cebu-philippines-834-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Cebu Matrix Airfare Search by ITA Software will price this at $862. Use those dates on Expedia should Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-08T17:43:56.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329339",
-   "titre": "American: Chicago – Tokyo, Japan. $891 (Basic Economy) / $1,151 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/08/american-chicago-tokyo-japan-891-basic-economy-1151-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Tokyo American’s $1,151 fare is a regular economy fare with ONE checked bag and a normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-08T17:33:31.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329335",
-   "titre": "American: Miami – Tokyo, Japan. $891 (Basic Economy) / $1,191 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/08/american-miami-tokyo-japan-891-basic-economy-1191-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Tokyo American’s $1,191 fare is a regular economy fare with ONE checked bag and a normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-08T17:23:33.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329331",
-   "titre": "Korean Air: New York – Manila, Philippines. $795. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/08/korean-air-new-york-manila-philippines-795-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Manila Matrix Airfare Search by ITA Software will price this at $822. Use those dates on Expedia should Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-08T17:13:52.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329327",
-   "titre": "United: Boston – Manila, Philippines. $868 (Basic Economy) / $958 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/08/united-boston-manila-philippines-868-basic-economy-958-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Manila. United’s $958 fare is a regular economy fare with TWO checked bags , normal size carry-on and Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-08T17:03:09.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=784579",
-   "titre": "🌎 South America from only €438! Open-jaw Lufthansa / United flights from Poland",
-   "lien": "https://www.fly4free.com/flight-deals/europe/open-jaw-flights-from-poland-to-south-america/",
-   "texte": "This is a very interesting fare if you’re flexible with your departure and return cities. Flights start in Wrocław, Kraków, Poznań or Warsaw, but instead of returning to Poland, you fly back to Berlin, Vienna, Frankfurt or Munich. It’s still booked as one ticket, just with different cities at each end.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-08T17:00:29.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329323",
-   "titre": "United: Washington D.C. – Manila, Philippines. $900 (Basic Economy) / $1,140 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/08/united-washington-d-c-manila-philippines-900-basic-economy-1140-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Manila. United’s $1,140 fare is a regular economy fare with TWO checked bags , normal size carry-on and Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-08T16:53:37.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=784471",
-   "titre": "🌿🌸 Bali + Guangzhou in one trip! Full-service flights from Frankfurt to Indonesia from €531 return",
-   "lien": "https://www.fly4free.com/flight-deals/europe/frankfurt-to-bali-e531/",
-   "texte": "If Bali has been on your list, this is a particularly interesting way to do it. Full-service return flights from Frankfurt to Bali start from €524, giving you an affordable long-haul trip to one of Southeast Asia’s most varied island destinations. And there’s a bonus: the return journey includes an 18-hour layover in Guangzhou, so with a little planning, you can turn the stop into a second destination rather than just spending the day at the airport.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-08T15:30:41.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=784462",
-   "titre": "SPRING 2027 🚢✨ Mediterranean MSC Splendida cruise through Italy and Greece for just €353 p.p.",
-   "lien": "https://www.fly4free.com/flight-deals/europe/cheap-msc-cruise-italy-greece/",
-   "texte": "This is a great short cruise if you want to combine a few days in Rome with Greece and southern Italy, then finish on the Adriatic coast in Trieste rather than sailing back to where you started.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-08T14:00:21.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=784426",
-   "titre": "🇳🇦 Namibia from €625 return! Comfortable Lufthansa Group flights from Vienna",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-vienna-to-namibia-e625/",
-   "texte": "If Namibia has been sitting on your bucket list, this is a very tempting reason to finally go. Lufthansa Group flights from Vienna to Windhoek are available from around €625 return, with the itinerary operated by Austrian Airlines and Edelweiss Air.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-08T12:30:06.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=784467",
-   "titre": "Stylish Budapest stay🌟 Recently renovated 4* Danubius hotel with indoor pool for just €58/double",
-   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-danubius-hotel-in-budapest/",
-   "texte": "If you want a Budapest hotel that feels fresh and modern but still offers more facilities than the typical city stay, this is a particularly practical option. The property has been recently refurbished, with updated public spaces and a more contemporary look, while keeping one of its biggest advantages: an indoor swimming pool, fitness centre and saunas — all with a metro station almost directly outside.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-08T11:00:33.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=784512",
-   "titre": "Cheap full-service flights from Milan to many Asian destinations from €445",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-milan-to-malaysia-e445/",
-   "texte": "Pack your bags for an unforgettable adventure! Fly Air China to Kuala Lumpur starting at €445 roundtrip. Delicious cuisine, lush rainforests, tropical beaches, and vibrant culture are just a flight away.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-08T10:00:29.000Z"
   }
  ]
 }
