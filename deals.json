@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T01:39:22.133Z",
+ "maj": "2026-12-27T08:57:33.558Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -14,7 +14,7 @@
   {
    "nom": "YDeals",
    "ok": false,
-   "erreur": "HTTP 404"
+   "erreur": "HTTP 403"
   },
   {
    "nom": "Fly4free",
@@ -28,6 +28,15 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787619",
+   "titre": "Cheap full-service Hainan Airlines flights from London to Malaysia & Indonesia from £367",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-malaysia-indonesia-p367-2/",
+   "texte": "If Southeast Asia is on your bucket list, check the available dates and destinations to find a bargain for your next tropical getaway!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-27T08:00:11.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=787596",
    "titre": "HIGH SEASON 🏝️ 🐠 Cheap British Airways flights from London to mega exotic St. Kitts and Nevis for £449",
@@ -4518,15 +4527,6 @@
    "source": "Fly4free",
    "dollar": "USD",
    "date": "2026-12-10T17:49:57.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329475",
-   "titre": "Korean Air: Dallas – Singapore. $939. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/10/korean-air-dallas-singapore-939-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Singapore Sample Travel Date: February 9th – 16th, 2027 This is just ONE SAMPLE travel date, for more Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-10T17:43:18.000Z"
   }
  ]
 }
