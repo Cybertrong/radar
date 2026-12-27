@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-27T08:57:33.558Z",
+ "maj": "2026-12-27T16:59:40.534Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -14,7 +14,7 @@
   {
    "nom": "YDeals",
    "ok": false,
-   "erreur": "HTTP 403"
+   "erreur": "HTTP 404"
   },
   {
    "nom": "Fly4free",
@@ -28,6 +28,87 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330527",
+   "titre": "Qatar Airways: Washington D.C. – Bengaluru, India. $901. Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/27/qatar-airways-washington-d-c-bengaluru-india-901-roundtrip-including-all-taxes/",
+   "texte": "A good sale to Bengaluru Sample Travel Date: March 15th – 22nd, 2027 This is just ONE SAMPLE travel date, for more Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-27T16:53:54.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787747",
+   "titre": "Fantastic deal to Australia! 🐨 🦘 Cheap full-service flights from London to Melbourne & Sydney from £499",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-australia-p499/",
+   "texte": "Score an incredible long-haul flight deal with cheap Air China flights to Sydney or Melbourne starting at just £499 return. If Australia has been on your bucket list, this is the kind of fare worth jumping on, especially considering the huge distance between the UK and Australia.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-27T16:00:49.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787688",
+   "titre": "B&B stay at highly rated and sea view 4* hotel on the island Lombok, Indonesia 🌴 🌊 for €30/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-lombok-e30/",
+   "texte": "Enjoy a tropical getaway on the beautiful Indonesian island of Lombok, where stunning sea views and laid-back island vibes await. This highly rated 4-star hotel offers a comfortable B&B stay, making it an excellent base for exploring the island's beaches, natural beauty and local attractions. Even better, you can enjoy this seaside escape for just €30 per night for two people, including breakfast!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-27T15:00:13.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787680",
+   "titre": "Cheap full-service flights from Milan & London to Shanghai, China 🏮 from €446",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-milan-london-to-shanghai-e446/",
+   "texte": "Gulf Air is offering discounted fares from the UK and Italy to China! Tickets available from €446 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-27T14:00:27.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787667",
+   "titre": "Exotic escape 🏝️ Flights from many European cities to Zanzibar from €541",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-zanzibar-e541/",
+   "texte": "An exotic island escape doesn't have to cost a fortune! Fly to Zanzibar from €541 return with Cndor. This Tanzanian gem awaits with powder-white beaches, spectacular coral reefs, traditional fishing villages and the rich cultural heritage of Stone Town. Whether you're planning a romantic holiday or an adventurous tropical getaway, Zanzibar has all the ingredients for an unforgettable trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-27T13:00:31.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787650",
+   "titre": "Athens city break 💕 Well-rated and central 4* Brown Acropol Hotel with spa facilities ♨️ for €62/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-athens-e62-2/",
+   "texte": "Combine sightseeing and relaxation with a budget-friendly stay in Athens! The well-rated 4-star Brown Acropol Hotel welcomes guests with contemporary interiors, comfortable rooms and spa facilities for some well-deserved downtime. At just €62 per double room, it's an appealing option for a getaway in the Greek capital.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-27T12:00:09.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787644",
+   "titre": "Etihad Airways flights from Warsaw to the Philippines 🏝️ for €577",
+   "lien": "https://www.fly4free.com/flight-deals/europe/etihad-airways-flights-from-warsaw-to-the-philippines-e577/",
+   "texte": "Looking for your next tropical getaway? Take advantage of this great Etihad Airways flight deal to Manila for just €577 round trip!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-27T11:00:47.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787636",
+   "titre": "2-in-1 trip from Bucharest to Istanbul and Beijing, China for €506",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-bucharest-to-istanbul-and-beijing-e506/",
+   "texte": "Why settle for one destination when you can explore two? Fly from Bucharest to Beijing, China with a 4-day stop in Istanbul, Turkey, on the way back. Enjoy a fascinating stop in Istanbul, where European and Asian cultures meet, then discover Beijing's imperial palaces, ancient temples and vibrant street life. This 2-in-1 adventure combines two unforgettable destinations for just €506!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-27T10:00:26.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=787627",
+   "titre": "GREAT DEAL 🤩 Cheap flights from Czechia & Spain to New York 🗽 from €335",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-czechia-spain-to-new-york-e363/",
+   "texte": "TAP is offering discounted flights to John F. Kennedy (JFK) and Newark Liberty (EWR) airports! Tickets available from only €335 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-27T09:00:42.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=787619",
    "titre": "Cheap full-service Hainan Airlines flights from London to Malaysia & Indonesia from £367",
@@ -4446,87 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-12-10T19:23:04.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=784849",
-   "titre": "PRICE DROP 💥 Cheap full-service flights from several European cities to Bali, Indonesia from €499",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-europe-to-bali-e499/",
-   "texte": "Escape to paradise without breaking the bank — discover stunning Bali with round-trip China Southern Airlines flights to Denpasar starting at just £497/€499. Your tropical adventure awaits!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-10T19:18:57.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329503",
-   "titre": "American: Phoenix – Okinawa, Japan. $900 (Basic Economy) / $1,200 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/10/american-phoenix-okinawa-japan-900-basic-economy-1200-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Okinawa American’s $1,200 fare is a regular economy fare with ONE checked bag and a normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-10T19:18:37.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329499",
-   "titre": "All Nippon Airways: New York – Bangkok, Thailand. $734. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/10/all-nippon-airways-new-york-bangkok-thailand-734-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Bangkok. Pricing can vary slightly depending on routing. Sample Travel Date: October 6th – 13th, 2027 This is Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-10T18:53:36.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329495",
-   "titre": "Cathay Pacific: San Francisco – Kota Kinabalu, Malaysia. $918. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/10/cathay-pacific-san-francisco-kota-kinabalu-malaysia-918-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Kota Kinabalu Sample Travel Date: April 6th – 14th, 2027 This is just ONE SAMPLE travel date, for Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-10T18:23:53.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=784935",
-   "titre": "Excellent deal to Mexico’s Pacific Coast 😎 ✌️ Full-service direct LOT charter flights from Poland to Puerto Vallarta for €511",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-poland-to-puerto-vallarta/",
-   "texte": "LOT is offering great airfares from the UK to Mexico's Pacific Coast. Book your return flights to Puerto Vallarta from €511 for a round trip!",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-10T18:22:23.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329491",
-   "titre": "American: Philadelphia – Okinawa, Japan. $900 (Basic Economy) / $1,200 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/10/american-philadelphia-okinawa-japan-900-basic-economy-1200-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Okinawa American’s $1,200 fare is a regular economy fare with ONE checked bag and a normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-10T18:13:58.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329486",
-   "titre": "American: Seattle – Charleston, South Carolina (and vice versa). $232 (Basic Economy) / $362 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/10/american-seattle-charleston-south-carolina-and-vice-versa-232-basic-economy-362-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to/from Charleston The $362 fare is the regular fare which allows for normal size carry-on and one personal item Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-10T18:03:31.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329481",
-   "titre": "Delta / KLM Royal Dutch: Los Angeles – New Delhi, India. $841 (Basic Economy) / $991 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/10/delta-klm-royal-dutch-los-angeles-new-delhi-india-841-basic-economy-991-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to New Delhi The $991 fare includes advance seat assignment, normal size carry-on and one checked bag. Delta / Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-10T17:53:57.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=784958",
-   "titre": "⚡State of disaster in the Maldives: Tourists moved to land as cyclone nears",
-   "lien": "https://www.fly4free.com/flight-deals/europe/state-of-disaster-in-the-maldives-tourists-moved-to-land-as-cyclone-nears/",
-   "texte": "The Maldives has declared a state of disaster as powerful tropical cyclone Kaani approaches the country. Domestic flights are being cancelled, seaplane operations have been suspended and maritime transport between islands has been restricted. At resorts in the areas most at risk, tourists have already been relocated from overwater villas to accommodation on land. According to the latest weather forecast, the cyclone will reach the archipelago overnight from 10 to 11 December.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-10T17:49:57.000Z"
   }
  ]
 }
