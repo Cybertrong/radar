@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-29T21:17:16.545Z",
+ "maj": "2026-12-30T02:46:03.261Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,15 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=788153",
+   "titre": "Full-service direct flights from London to the tropical island of Hainan, China 🏝️ for £483",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-hainan-p483/",
+   "texte": "Discover China like never before: fly Hainan Airlines to the tropical paradise of Hainan with full-service comfort — starting from just £483 return with checked bags included. Your next adventure awaits!",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-29T21:30:00.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=788161",
    "titre": "Off to South Korea 🍜 🇰🇷 SAS flights from several Polish cities to Seoul from €562",
@@ -4518,15 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-12-13T17:33:57.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329661",
-   "titre": "American: Miami – Fukuoka, Japan. $900 (Basic Economy) / $1,200 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/13/american-miami-fukuoka-japan-900-basic-economy-1200-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Fukuoka American’s $1,200 fare is a regular economy fare with ONE checked bag and a normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-13T17:23:31.000Z"
   }
  ]
 }
