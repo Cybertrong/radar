@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T02:46:03.261Z",
+ "maj": "2026-12-30T11:58:04.244Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,51 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=788176",
+   "titre": "Switzerland getaway 🇨🇭 Stylish stay at recently renovated 4* Leonardo boutique hotel in Zurich from €134/double",
+   "lien": "https://www.fly4free.com/flight-deals/europe/leonardo-hotel-zurich-134/",
+   "texte": "Historic Bauhaus architecture, beautifully redesigned interiors and the reliable quality of a renowned European hotel brand — an appealing choice for a stylish and comfortable stay in Switzerland's largest city.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-30T11:00:01.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=788220",
+   "titre": "Deal alert! 💥 Cheap full-service flights from London to Beijing, China for £360",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-london-to-beijing-p360/",
+   "texte": "Looking for an affordable way to visit one of Asia’s most fascinating capitals? Royal Jordanian is offering return flights from London to Beijing from just £360, with checked baggage included.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-30T10:00:19.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=788228",
+   "titre": "HIGH SEASON 🌴 🥥 Cheap non-stop flights from Dusseldorf to Curaçao for €497",
+   "lien": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-dusseldorf-to-curacao-e497/",
+   "texte": "Trade grey skies for turquoise bays, warm Caribbean evenings and colorful waterfront streets. With discounted Corendon flights to Curaçao from €497 return, this is an easy way to turn winter into a proper tropical break.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-30T09:03:29.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=788213",
+   "titre": "Winter escape in Florida 😎 🌊 Cheap direct flights from Manchester to Orlando for £372",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-manchester-to-orlando-p372/",
+   "texte": "Escape the ordinary and fly Virgin Atlantic to the sun-soaked shores of Florida for just £372 return. No stopovers, no hassle — just you, the beach, and the best deal of the season.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-30T08:06:56.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=788210",
+   "titre": "Bargain fares! 😎 Cheap non-stop flights from Paris to Montreal, Canada for €343",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-paris-to-montreal-e343/",
+   "texte": "Looking for an incredible escape to Canada? This limited-time flight deal makes it easier than ever! Frenchbee is offering discounted direct flights to Montreal from just €343 return, offering one of the most affordable ways to experience one of North America’s most vibrant cities.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-30T07:10:32.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=788153",
    "titre": "Full-service direct flights from London to the tropical island of Hainan, China 🏝️ for £483",
@@ -4482,51 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-12-13T18:13:33.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329679",
-   "titre": "Korean Air: Seattle – Cebu, Philippines. $771. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/13/korean-air-seattle-cebu-philippines-771-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Cebu Matrix Airfare Search by ITA Software will price this at $803. Use those dates on Expedia should Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-13T18:03:00.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=785368",
-   "titre": "Discover Vietnam 🤩 🇻🇳 Qatar Airways flights from Berlin to Hanoi & Ho Chi Minh from €569",
-   "lien": "https://www.fly4free.com/flight-deals/europe/qatar-airways-flights-from-berlin-to-vietnam-e569/",
-   "texte": "Discover the magic of Vietnam with discounted Qatar Airways flights from just €569 return! This deal is perfect for travellers looking for an affordable long-haul adventure filled with culture, food, history, and unforgettable landscapes.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-13T18:00:26.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329674",
-   "titre": "Korean Air: Los Angeles – Cebu, Philippines. $751. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/13/korean-air-los-angeles-cebu-philippines-751-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Cebu Matrix Airfare Search by ITA Software will price this at $782. Use those dates on Expedia should Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-13T17:53:24.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329671",
-   "titre": "Korean Air: Dallas – Cebu, Philippines. $798. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/13/korean-air-dallas-cebu-philippines-798-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Cebu Matrix Airfare Search by ITA Software will price this at $862. Use those dates on Expedia should Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-13T17:43:50.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329667",
-   "titre": "American: Chicago – Okinawa, Japan. $900 (Basic Economy) / $1,160 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/13/american-chicago-okinawa-japan-900-basic-economy-1160-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Okinawa American’s $1,160 fare is a regular economy fare with ONE checked bag and a normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-13T17:33:57.000Z"
   }
  ]
 }
