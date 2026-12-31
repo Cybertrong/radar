@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-30T19:40:56.635Z",
+ "maj": "2026-12-31T01:06:33.647Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,33 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=788283",
+   "titre": "Cheap 💫 Historic hotel in the heart of Genoa from €51/double ☀️",
+   "lien": "https://www.fly4free.com/flight-deals/europe/cheap-hotel-genova-italy/",
+   "texte": "A great choice for a city break in Genoa, a stop before or after a Mediterranean cruise, or a longer adventure along the Ligurian coast. This hotel combines a historic address, contemporary comfort and a refreshingly informal atmosphere with an exceptionally convenient location.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-30T21:00:31.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=788255",
+   "titre": "🌏🌺 From Arabian deserts to South Pacific paradise! Round-the-world adventure from Poland, Germany, or France to UAE, Australia, Fiji & Hawaii from €1508",
+   "lien": "https://www.fly4free.com/flight-deals/europe/fiji-australia-hawaii-from-europe-e1508/",
+   "texte": "Four spectacular destinations, countless bucket-list experiences and one extraordinary journey around the globe! Discover the architectural wonders of Abu Dhabi, explore Australia's iconic harbour city, escape to the tropical islands of Fiji and finish your adventure among the volcanic landscapes and legendary beaches of Hawaii. With departure options from Warsaw, Frankfurt and Paris, this itinerary brings together some of the world's most desirable destinations in one exciting trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-30T20:00:57.000Z"
+  },
+  {
+   "id": "The Flight Deal|https://www.theflightdeal.com/?p=330770",
+   "titre": "United: San Francisco – Orlando, Florida (and vice versa). $260 (Basic Economy) / $390 (Regular Economy). Roundtrip, including all Taxes",
+   "lien": "https://www.theflightdeal.com/2026/12/30/united-san-francisco-orlando-florida-and-vice-versa-260-basic-economy-390-regular-economy-roundtrip-including-all-taxes/",
+   "texte": "A good sale to / from Orlando. The $390 fare is a regular economy fare which allows for normal size carry-on and Read More",
+   "source": "The Flight Deal",
+   "dollar": "USD",
+   "date": "2026-12-30T19:53:40.000Z"
+  },
   {
    "id": "The Flight Deal|https://www.theflightdeal.com/?p=330766",
    "titre": "Delta: Los Angeles – Philadelphia (and vice versa). $299 (Basic Economy) / $429 (Regular Economy). Roundtrip, including all Taxes",
@@ -4500,33 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-12-14T17:03:47.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=785675",
-   "titre": "HIGH SEASON 🌴 🥥 B&B stay at 4* Krabi Maritime Resort in Thailand for €62/double",
-   "lien": "https://www.fly4free.com/flight-deals/europe/4-star-hotel-in-krabi-e62/",
-   "texte": "Hotel bargain for your tropical escape! Book a bed and breakfast stay at the 4* resort starting at only €62 per night.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-14T17:00:39.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329714",
-   "titre": "Korean Air: Washington D.C. – Bangkok, Thailand. $919. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/14/korean-air-washington-d-c-bangkok-thailand-919-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Bangkok. Pricing will vary slightly depending on routing Matrix Airfare Search by ITA Software will price this at Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-14T16:53:18.000Z"
-  },
-  {
-   "id": "Fly4free|https://www.fly4free.com/?p=785617",
-   "titre": "Brazilian Summer 😎 🍹 Flights from many European cities to Sao Paulo from €565",
-   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-italy-to-sao-paulo-e565/",
-   "texte": "Discover the vibrant culture and stunning landscapes of Brazil! Book discounted flights to Sao Paulo with Iberia or Latam (available only from Madrid) starting at only €565 for a round trip.",
-   "source": "Fly4free",
-   "dollar": "USD",
-   "date": "2026-12-14T16:00:26.000Z"
   }
  ]
 }
