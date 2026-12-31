@@ -1,5 +1,5 @@
 {
- "maj": "2026-12-31T01:06:33.647Z",
+ "maj": "2026-12-31T09:33:09.303Z",
  "sources": [
   {
    "nom": "Secret Flying",
@@ -28,6 +28,33 @@
   }
  ],
  "aubaines": [
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=788326",
+   "titre": "HIGH SEASON ☀️ 🌴 Air France flights from many German cities to Cancun, Mexico from €583",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-germany-to-cancun-e583/",
+   "texte": "Now’s the time! Enjoy Air France flights to Cancun starting at just €583 for a round trip. Relax on powdery sands, dive into the crystal-clear Caribbean waters, or treat yourself to the comfort of luxury resorts with world-class amenities and entertainment.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-31T09:00:57.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=788288",
+   "titre": "Australian Summer 😎 🏄 Cheap full-service flights from Luxembourg to Sydney for €683",
+   "lien": "https://www.fly4free.com/flight-deals/europe/flights-from-luxembourg-to-australia-e683/",
+   "texte": "This is the perfect deal for those planning an extended stay in Australia! China Southern Airlines are offering discounted full-service flights to Sydney starting at only €683 for a round trip.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-31T08:00:57.000Z"
+  },
+  {
+   "id": "Fly4free|https://www.fly4free.com/?p=788300",
+   "titre": "PEAK SEASON ☀️ 🌊 Cheap non-stop flights from Amsterdam to Curaçao for €520",
+   "lien": "https://www.fly4free.com/flight-deals/europe/direct-flights-from-amsterdam-to-curacao-e520/",
+   "texte": "Trade grey skies for turquoise bays, warm Caribbean evenings and colorful waterfront streets. With discounted Corendon flights to Curaçao from €520 return, this is an easy way to turn winter into a proper tropical break.",
+   "source": "Fly4free",
+   "dollar": "USD",
+   "date": "2026-12-31T07:00:04.000Z"
+  },
   {
    "id": "Fly4free|https://www.fly4free.com/?p=788283",
    "titre": "Cheap 💫 Historic hotel in the heart of Genoa from €51/double ☀️",
@@ -4500,33 +4527,6 @@
    "source": "The Flight Deal",
    "dollar": "USD",
    "date": "2026-12-14T17:33:11.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329725",
-   "titre": "American: Miami – Okinawa, Japan. $900 (Basic Economy) / $1,200 (Regular Economy). Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/14/american-miami-okinawa-japan-900-basic-economy-1200-regular-economy-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Okinawa American’s $1,200 fare is a regular economy fare with ONE checked bag and a normal size carry-on Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-14T17:23:10.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329722",
-   "titre": "Korean Air: New York – Chiang Mai, Thailand. $845. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/14/korean-air-new-york-chiang-mai-thailand-845-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Chiang Mai Matrix Airfare Search by ITA Software will price this at $881. Use those dates on Expedia Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-14T17:13:13.000Z"
-  },
-  {
-   "id": "The Flight Deal|https://www.theflightdeal.com/?p=329718",
-   "titre": "Korean Air: Boston – Bangkok, Thailand. $916. Roundtrip, including all Taxes",
-   "lien": "https://www.theflightdeal.com/2026/12/14/korean-air-boston-bangkok-thailand-916-roundtrip-including-all-taxes/",
-   "texte": "A good sale to Bangkok Matrix Airfare Search by ITA Software will price this at $954. Use those dates on Expedia should Read More",
-   "source": "The Flight Deal",
-   "dollar": "USD",
-   "date": "2026-12-14T17:03:47.000Z"
   }
  ]
 }
